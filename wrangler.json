@@ -7,12 +7,15 @@
     "directory": "./client/dist",
     "binding": "ASSETS",
     "not_found_handling": "none",
+    "html_handling": "none",
     "run_worker_first": [
       "/*",
       "!/assets/*",
       "!/favicon*",
       "!/rv-*",
       "!/ads.txt",
+      "!/robots.txt",
+      "!/sitemap.xml",
       "!/site.webmanifest",
       "!/apple-touch-icon.png"
     ]

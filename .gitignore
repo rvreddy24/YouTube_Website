@@ -4,20 +4,22 @@ client/node_modules/
 server/node_modules/
 
 # Production builds
+dist/
 client/dist/
+client/dist-ssr/
 
-# Uploads and temporary generated audio/video files
-server/uploads/*
-!server/uploads/.gitkeep
-server/outputs/*
-!server/outputs/.gitkeep
+# Local QC screenshots
+qc/
 
 # Wrangler / local tool caches & temp test dirs
 .wrangler/
 temp_image_test/
 
-# Environment and logs
+# Environment, secrets, and logs
 .env
+.env.*
+*.pem
+*.key
 *.log
 npm-debug.log*
 

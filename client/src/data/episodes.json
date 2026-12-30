@@ -1,0 +1,676 @@
+[
+  {
+    "number": 6,
+    "slug": "nano-banana-3-tested",
+    "title": "Nano Banana 3 Tested: Edit One Object, Keep the Rest (5 Tests)",
+    "date": "2026-12-30",
+    "youtubeId": "tqpGEpjegLc",
+    "youtubeUrl": "https://youtu.be/tqpGEpjegLc",
+    "keyword": "BANANA",
+    "instagramTeaserUrl": null,
+    "category": "Image & Design",
+    "featured": true,
+    "keyStat": {
+      "value": "5",
+      "label": "Hands-on tests"
+    },
+    "summary": "Five real hands-on edits inside Google Gemini with Nano Banana 3 — one-object headline swap, exact #HEX recolor, layer splitting, transparent PNG cutout, 3-scene character consistency, and in-image translation — plus the honest free-vs-paid limits catch.",
+    "plainEnglishSummary": [
+      "Google launched Nano Banana 3 on December 8, 2026 (recapped December 29, 2026) inside the Gemini app, Google Flow, and Google Pics. Unlike older image generators that scramble the whole frame when you tweak one word, Nano Banana 3 aims to change just the object you name and leave everything else alone.",
+      "We ran 5 practical everyday tests to see where it holds up on the free plan and where Google draws the paywall — including interactive multi-layer splitting in Flow Image Extract and SVG editing, which require paid plans.",
+      "Below you will find all 5 copyable prompts exactly as tested in the episode, plus every official Google documentation, limits, and API pricing link."
+    ],
+    "takeaways": [
+      "One-object headline swaps and exact #HEX color edits work reliably while keeping surrounding layout elements locked.",
+      "Interactive multi-layer splitting (Flow Image Extract, up to 6 transparent PNG layers) and the SVG Editor are paid-only (Google AI Plus, Pro, or Ultra).",
+      "Google Pics layers require AI Pro, Ultra, Education, or qualifying Workspace plans.",
+      "Native transparent PNG sticker generation and in-image English-to-Spanish translation keep fonts, colors, objects, and prices intact.",
+      "Multi-turn character consistency holds across 3 distinct scenes when you explicitly instruct the model to keep the exact same character design."
+    ],
+    "timestamps": [
+      { "time": "00:00", "label": "Hook: One Object Changes, Nothing Else Moves" },
+      { "time": "00:41", "label": "What Changed & Where Nano Banana 3 Is Free" },
+      { "time": "01:24", "label": "Test 1: One-Object Edit + #HEX Recolor" },
+      { "time": "02:23", "label": "Test 2: Split Into Layers (The Paywall Catch)" },
+      { "time": "03:36", "label": "Test 3: Native Transparent PNG Cutout" },
+      { "time": "04:30", "label": "Test 4: Character Consistency & @stylename" },
+      { "time": "05:40", "label": "Test 5: In-Image English to Spanish Translate" },
+      { "time": "06:35", "label": "Verdict: Free vs Paid Limits, API Pricing & Trust" }
+    ],
+    "resources": [
+      {
+        "label": "Gemini App Usage Limits (Official Support)",
+        "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+        "type": "docs",
+        "note": "Check current free vs. paid daily generation caps."
+      },
+      {
+        "label": "Gemini Image Resolution Guide",
+        "url": "https://support.google.com/gemini/answer/14286560?hl=en",
+        "type": "docs",
+        "note": "Resolution rules and export behavior."
+      },
+      {
+        "label": "Google Flow Limits (Paid Layers & Extract)",
+        "url": "https://support.google.com/flow/answer/16729550?hl=en",
+        "type": "docs",
+        "note": "Covers Flow Image Extract (up to 6 transparent PNG layers)."
+      },
+      {
+        "label": "Gemini API Pricing (Google AI Studio)",
+        "url": "https://aistudio.google.com/docs/pricing",
+        "type": "pricing",
+        "note": "Current developer API token and image pricing."
+      }
+    ],
+    "prompts": [
+      {
+        "title": "Test 1A — One-Object Headline Swap",
+        "content": "Change only the headline text to 'SALE ENDS FRIDAY'. Keep everything else exactly the same."
+      },
+      {
+        "title": "Test 1B — Exact #HEX Recolor",
+        "content": "Recolor only the travel mug to hex #2563EB. Change nothing else."
+      },
+      {
+        "title": "Test 2 — Split Into Layers (Paywall Note)",
+        "content": "Interactive multi-layer splitting (Flow Image Extract, up to 6 transparent PNG layers) and SVG Editor are paid-only (Google AI Plus, Pro, or Ultra), and Google Pics layers require AI Pro, Ultra, Education, or qualifying Workspace plans.",
+        "note": "Not a free-tier prompt — documented here so you know before upgrading."
+      },
+      {
+        "title": "Test 3 — Native Transparent PNG Sticker",
+        "content": "Create a sticker of a cartoon robot holding a banana, transparent background, PNG."
+      },
+      {
+        "title": "Test 4 — 3-Turn Character Consistency",
+        "content": "Turn 1: Create a friendly flat-cartoon yellow-and-navy studio robot sitting at a clean wooden desk, 16:9.\nTurn 2: Keep the exact same robot character and design. Now show it holding a coffee cup outdoors in a sunny park.\nTurn 3: Keep the exact same robot character and design. Now show it sketching on a white studio board."
+      },
+      {
+        "title": "Test 5 — In-Image English to Spanish Translation",
+        "content": "Translate all text in this poster from English into natural Spanish. Keep the exact same layout, fonts, colors, mug, and $29 price."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Blog — Google AI Updates (Dec 29, 2026)",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google DeepMind — Nano Banana 3 (Dec 8, 2026)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "publisher": "Google DeepMind"
+      },
+      {
+        "label": "Nano Banana 3 in the Gemini App",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google Flow + Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+        "publisher": "Google Labs"
+      },
+      {
+        "label": "Nano Banana in Google Pics",
+        "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+        "publisher": "Google Workspace"
+      }
+    ],
+    "disclosure": "Independent review: not sponsored, no affiliate links. Narration uses AI synthetic voice (Kokoro af_heart) with original testing, research, and editorial commentary.",
+    "duration": null,
+    "todos": [
+      "TODO: Add exact Instagram Episode 6 teaser post URL when published (instagramTeaserUrl).",
+      "TODO: Add exact video duration if you want duration included in VideoObject JSON-LD."
+    ]
+  },
+  {
+    "number": 5,
+    "slug": "6-free-github-repos-ai-video-studio",
+    "title": "6 Free GitHub Repos That Turn AI Into a Video Studio (Tested)",
+    "date": "2026-12-29",
+    "youtubeId": "EfQPSRr9sGY",
+    "youtubeUrl": "https://youtu.be/EfQPSRr9sGY",
+    "keyword": "STUDIO",
+    "instagramTeaserUrl": null,
+    "category": "Open Source & Video",
+    "featured": true,
+    "keyStat": {
+      "value": "6",
+      "label": "Repos audited"
+    },
+    "summary": "Three free GitHub repos built, timed, and rendered this exact video on a laptop for $0 — but auditing all 6 viral repos (294,413 combined stars as of Dec 29, 2026) uncovered commercial license, model-weight, or team-size catches in 4 of them.",
+    "plainEnglishSummary": [
+      "A lot of viral 'free AI video studio' GitHub repos look 100% open source until you read the LICENSE file and the default model card. We audited all 6 popular repos locally on Windows with an RTX 3050 Ti (4 GB VRAM) and 15.7 GB RAM.",
+      "The winning 4-piece commercial-safe $0 stack runs locally without non-commercial model weights: HyperFrames (Apache-2.0) for HTML-to-MP4 rendering, Kokoro TTS (Apache-2.0) for narration, WhisperX (BSD-2-Clause) for forced alignment, and Librosa (ISC) for beat/audio sync.",
+      "Use the cheat sheet below for every exact SPDX license, star snapshot (verified Dec 29, 2026), and direct GitHub link — and always re-check the live LICENSE file before monetizing."
+    ],
+    "takeaways": [
+      "HyperFrames (Apache-2.0, 115,750 stars on Dec 29, 2026) renders deterministic HTML/GSAP timelines straight to MP4 locally for $0.",
+      "VoiceStudio (137,275 stars) uses an AGPL-3.0 app license, and its default OmniVoice weights are CC-BY-NC — a real catch for monetized channels.",
+      "Video ShotCraft (29,662 stars) ships Apache-2.0 shot recipes, but its Remotion runtime is only free for teams of 3 or fewer people.",
+      "Librosa (ISC, 10,610 stars), Cinematic Scroll (MIT, 460 stars), and nobody (MIT, 656 stars) carry permissive code licenses.",
+      "Always run a 3-layer license audit before monetizing: repo LICENSE, bundled model weights, and runtime/asset dependencies."
+    ],
+    "timestamps": [
+      { "time": "00:00", "label": "3 Free GitHub Repos Built This Video (And 4 of 6 Hide a Trap)" },
+      { "time": "00:57", "label": "1. HyperFrames — HTML Timeline to MP4 ($0 Local CLI)" },
+      { "time": "02:21", "label": "2. VoiceStudio — The 137K-Star Commercial License Trap" },
+      { "time": "04:02", "label": "3. Video ShotCraft — 150 Shot Recipes & the Remotion 4-Person Wall" },
+      { "time": "05:18", "label": "Midpoint Commercial Scorecard (3 Down, 3 to Go)" },
+      { "time": "05:39", "label": "4. Librosa — Beat-Sync Audio Engine (Narration Master Clock)" },
+      { "time": "06:45", "label": "5. Cinematic Scroll — WebGL Backdrop Verdict (Episode 4 Callback)" },
+      { "time": "07:31", "label": "6. nobody — Zero-Asset WebGPU Shader Lab (17,679 LOC Audit)" },
+      { "time": "08:49", "label": "The Honest $0 Commercial Video Studio Blueprint (4-Piece Stack)" },
+      { "time": "09:37", "label": "The 3-Layer License Audit Rule & Free Cheat Sheet" }
+    ],
+    "resources": [
+      {
+        "label": "1. HyperFrames (Apache-2.0, 115,750★ Dec 29, 2026)",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "type": "repo",
+        "note": "HTML timeline to MP4 local CLI."
+      },
+      {
+        "label": "2. VoiceStudio (AGPL-3.0; default OmniVoice CC-BY-NC, 137,275★)",
+        "url": "https://github.com/debpalash/VoiceStudio",
+        "type": "repo",
+        "note": "Check model weights before commercial use."
+      },
+      {
+        "label": "3. Video ShotCraft (Apache-2.0 recipes; Remotion ≤3 free, 29,662★)",
+        "url": "https://github.com/Vincentwei1021/video-shotcraft",
+        "type": "repo",
+        "note": "150 shot recipes with Remotion runtime limits."
+      },
+      {
+        "label": "Video ShotCraft Live Shot Gallery",
+        "url": "https://vincentwei1021.github.io/video-shotcraft/",
+        "type": "tool",
+        "note": "Visual preview gallery for the 150 shot recipes."
+      },
+      {
+        "label": "4. Librosa (ISC, 10,610★ Dec 29, 2026)",
+        "url": "https://github.com/librosa/librosa",
+        "type": "repo",
+        "note": "Python audio analysis & beat-sync engine."
+      },
+      {
+        "label": "5. Cinematic Scroll (MIT, 460★ Dec 29, 2026)",
+        "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+        "type": "repo",
+        "note": "Code is MIT; check bundled assets separately (see Ep 4)."
+      },
+      {
+        "label": "6. nobody (MIT, 656★ Dec 29, 2026)",
+        "url": "https://github.com/EddizEge/nobody",
+        "type": "repo",
+        "note": "Zero-asset WebGPU shader lab."
+      },
+      {
+        "label": "Kokoro TTS (hexgrad/kokoro, Apache-2.0)",
+        "url": "https://github.com/hexgrad/kokoro",
+        "type": "repo",
+        "note": "Commercial-safe voice engine used in this episode."
+      },
+      {
+        "label": "WhisperX Forced Alignment (BSD-2-Clause)",
+        "url": "https://github.com/m-bain/whisperX",
+        "type": "repo",
+        "note": "Word-level timestamps for narration sync."
+      }
+    ],
+    "prompts": [
+      {
+        "title": "6-Repo Commercial License Cheat Sheet (Dec 29, 2026 Snapshot)",
+        "content": "1. HyperFrames — Apache-2.0 (commercial OK; verify dependencies)\n2. VoiceStudio — AGPL-3.0 app + default OmniVoice weights CC-BY-NC (non-commercial default trap)\n3. Video ShotCraft — Apache-2.0 recipes; Remotion runtime free only for teams <= 3 people\n4. Librosa — ISC (commercial OK)\n5. Cinematic Scroll — MIT code; 9/10 designs omit media/3D assets (check Episode 4)\n6. nobody — MIT (zero-asset WebGPU shader lab)",
+        "note": "Star counts, licenses, and pricing change over time — always verify the live LICENSE and model card before monetizing."
+      },
+      {
+        "title": "The 3-Layer Commercial License Audit Checklist",
+        "content": "Layer 1 — Repository LICENSE file (MIT, Apache-2.0, ISC vs. AGPL-3.0 or source-available)\nLayer 2 — Default AI model weights / checkpoints (watch for CC-BY-NC or research-only weights)\nLayer 3 — Runtime, fonts, video, audio & 3D assets (e.g., team-size caps or missing asset licenses)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "HyperFrames Repository",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "publisher": "GitHub / HeyGen"
+      },
+      {
+        "label": "VoiceStudio Repository",
+        "url": "https://github.com/debpalash/VoiceStudio",
+        "publisher": "GitHub"
+      },
+      {
+        "label": "Video ShotCraft Repository",
+        "url": "https://github.com/Vincentwei1021/video-shotcraft",
+        "publisher": "GitHub"
+      },
+      {
+        "label": "Librosa Repository",
+        "url": "https://github.com/librosa/librosa",
+        "publisher": "GitHub"
+      },
+      {
+        "label": "Kokoro TTS Repository",
+        "url": "https://github.com/hexgrad/kokoro",
+        "publisher": "GitHub"
+      },
+      {
+        "label": "WhisperX Repository",
+        "url": "https://github.com/m-bain/whisperX",
+        "publisher": "GitHub"
+      }
+    ],
+    "disclosure": "Tested locally Dec 29, 2026 on RTX 3050 Ti (4,096 MiB VRAM), 15.7 GB RAM, Windows, Node v24.17.0, FFmpeg 8.1.2, HyperFrames CLI v0.9.52, Python 3.12 (librosa 1.0.1). Narration uses Kokoro TTS (Apache-2.0). Not sponsored.",
+    "duration": null,
+    "todos": [
+      "TODO: Add exact Instagram Episode 5 teaser post URL when published (instagramTeaserUrl).",
+      "TODO: Add exact video duration if you want duration included in VideoObject JSON-LD."
+    ]
+  },
+  {
+    "number": 4,
+    "slug": "cinematic-scroll-ai-skill-tested",
+    "title": "This Free AI Skill Builds Movie-Like Scroll Websites (All 10 Tested)",
+    "date": "2026-12-28",
+    "youtubeId": "eGNJEpwhe3g",
+    "youtubeUrl": "https://youtu.be/eGNJEpwhe3g",
+    "keyword": "SCROLL",
+    "instagramTeaserUrl": null,
+    "category": "Web & Code",
+    "featured": true,
+    "keyStat": {
+      "value": "9/10",
+      "label": "Missing bundled assets"
+    },
+    "summary": "We audited every line of scrub.js inside Motionsites-AI/cinematic-scroll, walked through all 10 official showcases uncut, built an offline WebGL2 site from scratch (HelioGrid), and caught the 3 beginner traps — including 9 of 10 designs shipping without media files.",
+    "plainEnglishSummary": [
+      "The free MIT-licensed GitHub skill Motionsites-AI/cinematic-scroll turns your browser scroll bar into a movie play button using WebCodecs frame scrubbing. It looks jaw-dropping in demos, so we checked what is actually inside the repo.",
+      "The honest catch: 9 of the 10 included designs do not ship their video, image, or 3D model assets in the repo — meaning you need to bring your own licensed media or generate an offline WebGL2 scene (like our HelioGrid test).",
+      "Use the verified install command and official links below. Watch out for lookalike domains — only trust the official GitHub repo and motionsites.ai links listed here."
+    ],
+    "takeaways": [
+      "The skill code itself is free and MIT-licensed ($0) with a compact 99-line WebCodecs scrubbing engine (scrub.js).",
+      "9 of the 10 showcased designs ship without their bundled video, image, or 3D model files.",
+      "Split licensing applies: check the repo MIT license separately from template/service terms on motionsites.ai.",
+      "You can build a 100% offline WebGL2 scroll experience (HelioGrid test) with reverse scroll parity and zero external media dependencies.",
+      "Use only the official GitHub repo and motionsites.ai domain — avoid third-party clones."
+    ],
+    "timestamps": [
+      { "time": "00:00", "label": "Scroll = Movie (Hook, MIT $0 Proof & 9/10 Catch)" },
+      { "time": "01:00", "label": "How the Skill Works & Split-License Fine Print" },
+      { "time": "02:25", "label": "Watch Designs 1–5 Uncut (Missing-Asset Audit)" },
+      { "time": "03:46", "label": "Watch Designs 6–10 Uncut & Full 10-Row Matrix" },
+      { "time": "05:05", "label": "Inside scrub.js (99-Line WebCodecs Engine & Safety Scan)" },
+      { "time": "06:18", "label": "Live Build Test A: HelioGrid (Offline WebGL2 & Reverse Parity)" },
+      { "time": "07:46", "label": "Test B: 3 Real Traps, Paid Pricing & Domain Warning" },
+      { "time": "09:36", "label": "Verdict, Copy-Paste Install Command & Key Rule" }
+    ],
+    "resources": [
+      {
+        "label": "Motionsites-AI/cinematic-scroll (MIT, $0)",
+        "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+        "type": "repo",
+        "note": "Official GitHub skill repository."
+      },
+      {
+        "label": "MotionSites Official Website",
+        "url": "https://motionsites.ai",
+        "type": "tool",
+        "note": "Official domain warning: avoid lookalike sites."
+      },
+      {
+        "label": "MotionSites Free Templates",
+        "url": "https://motionsites.ai/templates/free",
+        "type": "template"
+      },
+      {
+        "label": "MotionSites Studio",
+        "url": "https://motionsites.ai/studio",
+        "type": "tool"
+      },
+      {
+        "label": "Parent Repo: Motionsites-AI/claude-skill",
+        "url": "https://github.com/Motionsites-AI/claude-skill",
+        "type": "repo"
+      },
+      {
+        "label": "mp4box.js (MP4 Demuxing Library)",
+        "url": "https://github.com/gpac/mp4box.js",
+        "type": "repo"
+      }
+    ],
+    "prompts": [
+      {
+        "title": "Claude Code Install Command (Copy-Paste)",
+        "content": "/plugin marketplace add Motionsites-AI/cinematic-scroll\n/plugin install cinematic-scroll-websites@cinematic-scroll-websites-skill",
+        "note": "Re-check the official repository README before installing or using paid add-ons."
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub — Motionsites-AI/cinematic-scroll",
+        "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+        "publisher": "GitHub"
+      },
+      {
+        "label": "MotionSites Terms",
+        "url": "https://motionsites.ai/terms",
+        "publisher": "MotionSites"
+      },
+      {
+        "label": "MotionSites Free Templates",
+        "url": "https://motionsites.ai/templates/free",
+        "publisher": "MotionSites"
+      },
+      {
+        "label": "gpac/mp4box.js",
+        "url": "https://github.com/gpac/mp4box.js",
+        "publisher": "GitHub"
+      }
+    ],
+    "disclosure": "Independent audit — not sponsored or affiliated with MotionSites.ai. Narration uses synthetic voice (Kokoro af_heart). Re-check star counts and pricing before purchasing any paid templates.",
+    "duration": null,
+    "todos": [
+      "TODO: Add exact Instagram Episode 4 teaser post URL when published (instagramTeaserUrl).",
+      "TODO: Add HelioGrid demo repo/link if you plan to publish it publicly.",
+      "TODO: Add exact video duration if you want duration included in VideoObject JSON-LD."
+    ]
+  },
+  {
+    "number": 3,
+    "slug": "ai-predictions-2027-jobs-graded",
+    "title": "AI Predictions 2027: 7 Changes Coming to Your Job (Graded)",
+    "date": "2026-12-27",
+    "youtubeId": "VD68JtSrnZs",
+    "youtubeUrl": "https://youtu.be/VD68JtSrnZs",
+    "keyword": null,
+    "instagramTeaserUrl": null,
+    "category": "AI Work & Career",
+    "featured": false,
+    "keyStat": {
+      "value": "7",
+      "label": "Graded predictions"
+    },
+    "summary": "AI agents can now finish up to 27 hours of expert work on checkable tasks in half the time. We locked 7 concrete 2027 predictions on a public scorecard — graded LIKELY, COIN-FLIP, or LONG SHOT — backed by primary research from METR, Stanford HAI, Gartner, and WEF.",
+    "plainEnglishSummary": [
+      "Instead of vague 2027 hype, this episode locks 7 specific workplace AI predictions onto a single public scorecard so we can grade our own track record in December 2027.",
+      "Every prediction includes the primary research behind the call, an explicit grade (LIKELY, COIN-FLIP, or LONG SHOT), what would prove it wrong, and 3 practical moves working professionals can make starting January 2027.",
+      "All primary research links from METR, Stanford HAI, Stanford Digital Economy Lab, Gartner, and the World Economic Forum are collected below."
+    ],
+    "takeaways": [
+      "Day-long checkable AI agents (up to 27 hours of expert work) are graded LIKELY to become standard tools for verifiable workflows.",
+      "Entry-level hiring pressure is graded LIKELY, supported by Stanford Digital Economy Lab research.",
+      "Gartner forecasts over 40% of agentic AI projects could be canceled by end-2027 (graded COIN-FLIP to LIKELY).",
+      "Verifiable agent identity and AI cybersecurity are both graded LIKELY to move mainstream in 2027.",
+      "Open models/AI sovereignty are graded COIN-FLIP, while narrow factory robots lead humanoid hype."
+    ],
+    "timestamps": [
+      { "time": "00:00", "label": "AI Agents Can Finish a Full Day of Work (Half the Time)" },
+      { "time": "01:06", "label": "Prediction 1: Day-Long Checkable Agents (LIKELY)" },
+      { "time": "02:07", "label": "Prediction 2: Entry-Level Hiring Squeeze (LIKELY)" },
+      { "time": "03:16", "label": "Prediction 3: Gartner Predicts Over 40% Canceled by End-2027" },
+      { "time": "04:11", "label": "Prediction 4: Verifiable Agents and Identity (LIKELY)" },
+      { "time": "04:54", "label": "Prediction 5: AI Safety and Cybersecurity Go Mainstream (LIKELY)" },
+      { "time": "05:40", "label": "Prediction 6: Open Models and AI Sovereignty (COIN-FLIP)" },
+      { "time": "06:22", "label": "Prediction 7: Narrow Factory Robots vs. Humanoid Hype" },
+      { "time": "07:05", "label": "The Locked 2027 Scorecard and 3 Honest January Moves" }
+    ],
+    "resources": [
+      {
+        "label": "METR Q4 2026 Capability Update",
+        "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+        "type": "docs",
+        "note": "Primary benchmark behind checkable long-horizon agent tasks."
+      },
+      {
+        "label": "Stanford HAI — 8 AI Predictions for 2027",
+        "url": "https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts",
+        "type": "docs"
+      },
+      {
+        "label": "Stanford Digital Economy Lab — Canaries (Aug 2026)",
+        "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+        "type": "docs"
+      },
+      {
+        "label": "Gartner Press Release — Agentic AI Cancellations",
+        "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+        "type": "docs"
+      },
+      {
+        "label": "WEF Future of Jobs 2025",
+        "url": "https://intelligence.weforum.org/topics/a1Gb0000000pTDREA2/key-issues/a1Gb00000017LD8EAM",
+        "type": "docs"
+      }
+    ],
+    "prompts": [],
+    "sources": [
+      {
+        "label": "METR (Nov 20, 2026) — Q4 2026 Capability Update",
+        "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+        "publisher": "METR"
+      },
+      {
+        "label": "Stanford HAI (Dec 18, 2026)",
+        "url": "https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts",
+        "publisher": "Stanford HAI"
+      },
+      {
+        "label": "Stanford Digital Economy Lab (Aug 2026)",
+        "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+        "publisher": "Stanford"
+      },
+      {
+        "label": "Gartner (June 25, 2025)",
+        "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+        "publisher": "Gartner"
+      },
+      {
+        "label": "World Economic Forum — Future of Jobs 2025",
+        "url": "https://intelligence.weforum.org/topics/a1Gb0000000pTDREA2/key-issues/a1Gb00000017LD8EAM",
+        "publisher": "WEF"
+      }
+    ],
+    "disclosure": "Independent editorial analysis — not sponsored, not career/legal/financial advice. Narration synthesized with Kokoro TTS (af_heart). Grades are December 2026 editorial judgments to be revisited publicly in December 2027.",
+    "duration": null,
+    "todos": [
+      "TODO: Optional — add an Instagram comment keyword & teaser post URL if you want a short route for Episode 3.",
+      "TODO: Add exact video duration if you want duration included in VideoObject JSON-LD."
+    ]
+  },
+  {
+    "number": 2,
+    "slug": "chatgpt-skydive-explained",
+    "title": "ChatGPT Skydive Explained: It Drives Your PC by Voice (Tested)",
+    "date": "2026-12-26",
+    "youtubeId": "qJqlW32bDhA",
+    "youtubeUrl": "https://youtu.be/qJqlW32bDhA",
+    "keyword": null,
+    "instagramTeaserUrl": null,
+    "category": "AI Agents",
+    "featured": false,
+    "keyStat": {
+      "value": "6/24",
+      "label": "Red-team retest audit"
+    },
+    "summary": "A plain-English breakdown of OpenAI's ChatGPT Skydive — how it streams live screen and voice into GPT-6.1 Terra, the free 60-min/week Plus holiday trial deadline, 5 desktop tasks audited, the background-listening quota drain, and how it compares to Meta Muse, Claude, and Gemini.",
+    "plainEnglishSummary": [
+      "OpenAI announced Skydive on December 14, 2026 as a live desktop-control feature inside ChatGPT powered by GPT-6.1 Terra. Instead of passing static screenshots back and forth, it streams your screen and voice in real time.",
+      "Transparency note: Skydive had not rolled out to our test PC at recording time, so our 5 desktop task evaluations audit attributed independent reviewer tests alongside official OpenAI demos — zero faked tests.",
+      "Check live pricing on chatgpt.com/pricing before paying, and watch out for the background-listening quota drain highlighted in the episode."
+    ],
+    "takeaways": [
+      "Skydive streams live desktop video and voice into GPT-6.1 Terra rather than relying only on periodic screenshots.",
+      "Plus subscribers received a holiday 60-minute/week trial window ending January 2, 2027 (11:30 PM IST).",
+      "Always audit background listening limits so idle time does not silently drain your weekly quota.",
+      "OpenAI's GPT-6.1 Terra System Card (§10.5.2) reports a 6/24 red-team retest audit — review safety limits before granting broad desktop access.",
+      "Regional pricing and plan terms change frequently; verify live pricing before upgrading."
+    ],
+    "timestamps": [
+      { "time": "00:00", "label": "What Is ChatGPT Skydive? (Hook & Proof)" },
+      { "time": "00:39", "label": "How Skydive Works (Live Video vs. Screenshots)" },
+      { "time": "01:47", "label": "Setup & Free 60-Min Plus Trial (Ends Jan 2)" },
+      { "time": "02:48", "label": "5 Real Desktop Jobs Audited (Honest Review)" },
+      { "time": "04:28", "label": "True US & India ₹ Pricing + Hidden Listening Drain" },
+      { "time": "05:52", "label": "Where It Fails, Privacy & OpenAI's 6/24 Red-Team Audit" },
+      { "time": "07:03", "label": "Skydive vs. Meta Muse, Claude & Google Gemini" },
+      { "time": "07:35", "label": "Final Verdict & 3-Step Safe-Start Rule" }
+    ],
+    "resources": [
+      {
+        "label": "OpenAI — Meet Skydive Announcement",
+        "url": "https://openai.com/index/meet-skydive/",
+        "type": "docs"
+      },
+      {
+        "label": "OpenAI Help Center — Using Skydive on Mac & Windows",
+        "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+        "type": "docs"
+      },
+      {
+        "label": "GPT-6.1 Terra System Card (§10.5.2)",
+        "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+        "type": "docs",
+        "note": "Includes OpenAI's red-team safety evaluation."
+      },
+      {
+        "label": "ChatGPT Live Pricing",
+        "url": "https://chatgpt.com/pricing",
+        "type": "pricing",
+        "note": "Check current regional US & India plans before paying."
+      }
+    ],
+    "prompts": [],
+    "sources": [
+      {
+        "label": "OpenAI Launch Film — Meet Skydive in ChatGPT (Dec 14, 2026)",
+        "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+        "publisher": "OpenAI"
+      },
+      {
+        "label": "OpenAI Livestream — Introducing Skydive in ChatGPT (Dec 14, 2026)",
+        "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+        "publisher": "OpenAI"
+      },
+      {
+        "label": "OpenAI Announcement — Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "publisher": "OpenAI"
+      },
+      {
+        "label": "OpenAI Help Center — Mac & Windows Guide",
+        "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+        "publisher": "OpenAI"
+      },
+      {
+        "label": "OpenAI GPT-6.1 Terra System Card (§10.5.2)",
+        "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+        "publisher": "OpenAI"
+      }
+    ],
+    "disclosure": "Independent review — not sponsored by or affiliated with OpenAI, Meta, Anthropic, or Google. Synthetic AI voiceover generated locally with Kokoro TTS (af_heart).",
+    "duration": null,
+    "todos": [
+      "TODO: Optional — add an Instagram comment keyword & teaser post URL if you want a short route for Episode 2.",
+      "TODO: Add exact video duration if you want duration included in VideoObject JSON-LD."
+    ]
+  },
+  {
+    "number": 1,
+    "slug": "what-is-muse-meta-ai-agent",
+    "title": "What Is Muse? Meta's Free AI Agent Explained & Tested (5 Real Tasks)",
+    "date": "2026-12-25",
+    "youtubeId": "XeYFUDwQdAQ",
+    "youtubeUrl": "https://youtu.be/XeYFUDwQdAQ",
+    "keyword": null,
+    "instagramTeaserUrl": null,
+    "category": "AI Agents",
+    "featured": false,
+    "keyStat": {
+      "value": "7",
+      "label": "Flagged privacy risks"
+    },
+    "summary": "In under 8 minutes: what Muse (Meta's free personal AI agent) actually does, 5 real everyday tasks tested safely with dummy data, India launch pricing notes, and the 7 privacy risks to check before connecting your accounts.",
+    "plainEnglishSummary": [
+      "Unlike a standard chatbot that only replies with text, Meta's Muse runs inside a cloud virtual machine, opens its own browser, keeps working after you close the app, and pauses for your approval before sending emails or buying anything.",
+      "Muse launched in the US on September 8, 2026 and rolled out in India in mid-December 2026 on iOS and WhatsApp (18+; Android marked coming soon). Paid US plans are reported at $20/month (Power) and $100/month (Maximum) — always check live in-app pricing before upgrading.",
+      "All personal demos in this episode use 100% dummy data. Review the 3-step safe start checklist and privacy sources below before granting account permissions."
+    ],
+    "takeaways": [
+      "Muse operates inside a cloud virtual machine with its own browser and continues tasks after you close the app.",
+      "It pauses for human approval before sending emails or making purchases.",
+      "US launch: Sep 8, 2026; India launch: mid-Dec 2026 on iOS and WhatsApp (18+; Android marked coming soon).",
+      "Free to start with a usage limit; Muse Confidential VM (user-key encrypted) was announced as upcoming, not confirmed live as of late Dec 2026.",
+      "Test with dummy data and minimal account permissions first — review the 7 flagged privacy risks highlighted in the episode."
+    ],
+    "timestamps": [
+      { "time": "00:00", "label": "What Is Muse? (Daily AI Agent Proof)" },
+      { "time": "00:50", "label": "Agent vs. Chatbot (Why Muse Is Different)" },
+      { "time": "01:47", "label": "5 Real Tasks Tested (Dummy Data)" },
+      { "time": "03:38", "label": "How It Works: Secure VM & Sentinel" },
+      { "time": "04:45", "label": "India Launch, Brands & Honest Pricing" },
+      { "time": "05:49", "label": "The Privacy Catch (7 Flagged Risks)" },
+      { "time": "06:49", "label": "Verdict & 3-Step Safe Start Checklist" }
+    ],
+    "resources": [
+      {
+        "label": "Meta Newsroom — Introducing Muse (Sep 8, 2026)",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+        "type": "docs"
+      },
+      {
+        "label": "Meta Newsroom — Muse India Launch (Dec 2026)",
+        "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+        "type": "docs"
+      },
+      {
+        "label": "Consumentenbond / CyberInsider Privacy Warning (Dec 23, 2026)",
+        "url": "https://cyberinsider.com/meta-muse-ai-agent-privacy-security-risks/",
+        "type": "docs",
+        "note": "Read before connecting sensitive accounts."
+      },
+      {
+        "label": "Personal AI Agents Feature Comparison",
+        "url": "https://jonathan-sullivan.com/blog/personal-ai-agents-feature-comparison",
+        "type": "docs"
+      }
+    ],
+    "prompts": [],
+    "sources": [
+      {
+        "label": "Meta Newsroom — Introducing Muse (Sep 8, 2026)",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+        "publisher": "Meta"
+      },
+      {
+        "label": "Meta Newsroom — India Launch (Dec 2026)",
+        "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+        "publisher": "Meta"
+      },
+      {
+        "label": "Meta Connect Keynote 2026",
+        "url": "https://www.youtube.com/watch?v=SdKFDIAGF24",
+        "publisher": "Meta"
+      },
+      {
+        "label": "CyberInsider / Consumentenbond Privacy Warning (Dec 23, 2026)",
+        "url": "https://cyberinsider.com/meta-muse-ai-agent-privacy-security-risks/",
+        "publisher": "CyberInsider"
+      },
+      {
+        "label": "Free Press Journal Hands-On Review (Dec 22, 2026)",
+        "url": "https://www.freepressjournal.in/tech/meta-muse-ai-review-a-very-handy-personal-assistant-that-needs-sensible-boundaries",
+        "publisher": "Free Press Journal"
+      }
+    ],
+    "disclosure": "Independent explainer — not sponsored, endorsed, or approved by Meta or any brand mentioned. Voiceover generated with open-source synthetic voice (Kokoro); all personal demos use 100% dummy data.",
+    "duration": null,
+    "todos": [
+      "TODO: Optional — add an Instagram comment keyword & teaser post URL if you want a short route for Episode 1.",
+      "TODO: Add exact video duration if you want duration included in VideoObject JSON-LD."
+    ]
+  }
+]
