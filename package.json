@@ -5,7 +5,7 @@
   "description": "Official website for the Raj Varshith (@rv_reddy) YouTube channel and @rajvarshith.ai Instagram.",
   "scripts": {
     "dev": "npm --prefix client run dev",
-    "build": "npm --prefix client run build && node scripts/prerender.mjs",
+    "build": "npm --prefix client install --include=dev && npm --prefix client run build && node scripts/prerender.mjs",
     "lint": "npm --prefix client run lint",
     "preview": "node scripts/preview.mjs",
     "prerender": "node scripts/prerender.mjs"
@@ -19,7 +19,7 @@
   ],
   "author": "Raj Varshith Reddy Malgireddy",
   "license": "UNLICENSED",
-  "devDependencies": {
+  "dependencies": {
     "wrangler": "^4.160.1"
   }
 }
