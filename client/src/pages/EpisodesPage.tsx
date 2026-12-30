@@ -38,25 +38,24 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
   return (
     <div className="mx-auto max-w-6xl space-y-10 px-5 py-12 sm:px-8 sm:py-16">
       <header className="prose-measure">
-        <p className="text-xs font-semibold text-cyan-400">Archive</p>
-        <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.025em] text-white sm:text-4xl">
+        <p className="text-xs font-semibold uppercase tracking-wider text-accent">Archive</p>
+        <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] text-ink sm:text-4xl">
           All <span className="key-num">{EPISODES.length}</span> episodes
         </h1>
-        <p className="mt-3 text-base leading-relaxed text-slate-300">
-          Search by topic, repo, tool name, or keyword. Every page includes the video, summary,
-          timestamps, prompts, and primary sources.
+        <p className="mt-3 text-base leading-relaxed text-ink-secondary">
+          Search every tested episode by topic, GitHub repo, tool name, or keyword. Every page
+          includes the video, full written summary, findings, timestamps, prompts, and sources.
         </p>
       </header>
 
-      {/* Open filter toolbar — no boxed container */}
-      <div className="space-y-4 border-y border-slate-800 py-5">
+      <div className="space-y-4 border-y border-line py-5">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div className="relative w-full md:max-w-md">
             <label htmlFor="episode-search" className="sr-only">
               Search episodes
             </label>
             <Search
-              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500"
+              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted"
               aria-hidden="true"
             />
             <input
@@ -65,23 +64,23 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search episodes or keywords..."
-              className="min-h-[44px] w-full rounded-lg border border-slate-800 bg-[#0b1220] pl-10 pr-10 text-sm text-white placeholder:text-slate-500 focus:border-cyan-400"
+              className="min-h-[44px] w-full rounded-lg border border-line bg-surface pl-10 pr-10 text-sm text-ink shadow-token-sm placeholder:text-ink-muted focus:border-accent"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery('')}
                 aria-label="Clear search"
-                className="absolute right-1.5 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-lg text-slate-400 hover:text-white"
+                className="absolute right-1.5 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-md text-ink-muted hover:bg-subtle hover:text-ink"
               >
                 <X className="h-4 w-4" />
               </button>
             )}
           </div>
 
-          <p className="text-xs text-slate-400">
-            Showing <span className="key-num font-semibold">{filtered.length}</span> of{' '}
-            <span className="key-num font-semibold">{EPISODES.length}</span>
+          <p className="text-xs font-medium text-ink-muted">
+            Showing <span className="key-num font-bold">{filtered.length}</span> of{' '}
+            <span className="key-num font-bold">{EPISODES.length}</span>
           </p>
         </div>
 
@@ -99,8 +98,8 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
                 onClick={() => setSelectedCategory(cat)}
                 className={`min-h-[40px] border-b-2 text-sm transition-colors ${
                   active
-                    ? 'border-cyan-400 font-semibold text-white'
-                    : 'border-transparent font-medium text-slate-400 hover:text-slate-200'
+                    ? 'border-accent font-semibold text-ink'
+                    : 'border-transparent font-medium text-ink-muted hover:text-ink'
                 }`}
               >
                 {cat}
@@ -117,9 +116,9 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
           ))}
         </div>
       ) : (
-        <div className="py-14 text-center">
-          <p className="text-lg font-semibold text-white">No episodes matched that filter.</p>
-          <p className="mt-2 text-sm text-slate-400">
+        <div className="py-16 text-center">
+          <p className="text-lg font-bold text-ink">No episodes matched that filter.</p>
+          <p className="mt-2 text-sm text-ink-muted">
             Try clearing your search or selecting &ldquo;All&rdquo;.
           </p>
           <button
@@ -128,7 +127,7 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
               setQuery('');
               setSelectedCategory('All');
             }}
-            className="mt-5 inline-flex min-h-[44px] items-center rounded-lg border border-slate-800 px-5 text-sm font-medium text-slate-200 hover:border-slate-600 hover:text-white"
+            className="mt-5 inline-flex min-h-[44px] items-center rounded-lg border border-line bg-surface px-5 text-sm font-semibold text-ink shadow-token-sm hover:border-line-strong"
           >
             Reset filters
           </button>

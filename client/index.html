@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,7 +9,20 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#060a14" />
+    <meta name="theme-color" content="#FAFAFA" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('rv_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved === 'dark' || (saved !== 'light' && prefersDark);
+          document.documentElement.classList.toggle('dark', isDark);
+          document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+          var tc = document.querySelector('meta[name="theme-color"]');
+          if (tc) tc.setAttribute('content', isDark ? '#070B14' : '#FAFAFA');
+        } catch (e) {}
+      })();
+    </script>
     <title>Raj Varshith — Daily AI, tested and explained simply.</title>
     <meta name="description" content="Official hub for the Raj Varshith (@rv_reddy) YouTube channel and @rajvarshith.ai Instagram. Watch daily hands-on AI tests and grab free prompts, repos, and cheat sheets." />
     <link rel="canonical" href="https://rajvarshith.com/" />
@@ -32,7 +45,7 @@
     />
     <!--ssr-head-->
   </head>
-  <body class="bg-[#060a14] text-slate-100 antialiased">
+  <body class="bg-canvas text-ink antialiased">
     <div id="root"><!--ssr-outlet--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

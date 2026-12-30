@@ -136,10 +136,10 @@ export function App({ initialPath }: AppProps) {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#060a14] text-slate-100">
+    <div className="flex min-h-screen flex-col bg-canvas text-ink transition-colors">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-cyan-500 focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-[#060a14]"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-canvas"
       >
         Skip to main content
       </a>
