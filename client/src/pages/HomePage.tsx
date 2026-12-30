@@ -1,212 +1,176 @@
-import { ArrowRight } from 'lucide-react';
+import { useMemo, useState } from 'react';
 import {
-  BEST_EPISODES,
+  ALL_CATEGORIES,
   EPISODES,
   KEYWORD_ROUTES,
-  LATEST_EPISODE,
   SITE,
   formatEpisodeNumber,
 } from '../data/site';
+import type { EpisodeCategory } from '../types/episode';
 import { AppLink } from '../components/AppLink';
-import { InstagramLogo, YouTubeLogo } from '../components/BrandIcons';
+import { InstagramLogo } from '../components/BrandIcons';
+import { ChannelHeader } from '../components/ChannelHeader';
 import { EpisodeCard } from '../components/EpisodeCard';
 import { EmailSignupSection } from '../components/EmailSignupSection';
 
 interface HomePageProps {
   onNavigate: (path: string) => void;
+  searchQuery: string;
+  onSearchChange: (q: string) => void;
 }
 
-export function HomePage({ onNavigate }: HomePageProps) {
-  const otherEpisodes = BEST_EPISODES.filter((ep) => ep.slug !== LATEST_EPISODE.slug);
-  const displayBest = otherEpisodes.length >= 2 ? otherEpisodes : EPISODES.slice(1, 4);
+export function HomePage({ onNavigate, searchQuery, onSearchChange }: HomePageProps) {
+  const [selectedCategory, setSelectedCategory] = useState<'All' | EpisodeCategory>('All');
+
+  const filtered = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    return EPISODES.filter((ep) => {
+      const catMatch = selectedCategory === 'All' || ep.category === selectedCategory;
+      if (!catMatch) return false;
+      if (!q) return true;
+      const haystack = [
+        ep.title,
+        ep.summary,
+        ep.category,
+        ep.keyword || '',
+        `ep ${ep.number}`,
+        `episode ${ep.number}`,
+        ...ep.resources.map((r) => r.label),
+        ...ep.prompts.map((p) => `${p.title} ${p.content}`),
+      ]
+        .join(' ')
+        .toLowerCase();
+      return haystack.includes(q);
+    });
+  }, [searchQuery, selectedCategory]);
 
   return (
     <div className="transition-colors">
-      {/* Publication Hero with subtle architectural grid + latest episode showcase */}
-      <section className="hero-backdrop border-b border-line">
-        <div className="hero-grid" aria-hidden="true" />
-        <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-12 sm:px-8 sm:pb-20 sm:pt-16">
-          <div className="rise-in max-w-3xl">
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-medium text-ink-muted">
-              <AppLink
-                href={SITE.youtubeUrl}
-                ariaLabel="YouTube channel @rv_reddy"
-                className="link-underline inline-flex items-center gap-1.5 text-ink-secondary hover:text-ink"
+      {/* YouTube-inspired Channel Header */}
+      <ChannelHeader currentPath="/" onNavigate={onNavigate} />
+
+      <div className="mx-auto max-w-7xl px-4 pb-8 pt-6 sm:px-6 lg:px-8">
+        {/* Horizontal Category Filter Chips Row */}
+        <div
+          className="no-scrollbar flex items-center gap-2 overflow-x-auto pb-2"
+          role="group"
+          aria-label="Filter videos by category"
+        >
+          {(['All', ...ALL_CATEGORIES] as const).map((cat) => {
+            const active = selectedCategory === cat;
+            return (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setSelectedCategory(cat)}
+                className={`inline-flex min-h-[38px] shrink-0 items-center whitespace-nowrap rounded-lg px-3.5 text-sm font-medium transition-colors ${
+                  active
+                    ? 'bg-ink text-canvas'
+                    : 'border border-line bg-surface text-ink-secondary hover:border-line-strong hover:text-ink'
+                }`}
               >
-                <YouTubeLogo className="h-3 w-[17px]" />
-                <span>{SITE.youtubeHandle}</span>
-              </AppLink>
-              <span aria-hidden="true">&middot;</span>
-              <AppLink
-                href={SITE.instagramUrl}
-                ariaLabel="Instagram @rajvarshith.ai"
-                className="link-underline inline-flex items-center gap-1.5 text-ink-secondary hover:text-ink"
-              >
-                <InstagramLogo className="h-3.5 w-3.5" />
-                <span>{SITE.instagramHandle}</span>
-              </AppLink>
-            </div>
-
-            <h1 className="mt-5 text-[2.4rem] font-extrabold leading-[1.06] tracking-[-0.035em] text-ink sm:text-5xl lg:text-[3.75rem]">
-              Daily AI,{' '}
-              <span className="bg-gradient-to-r from-sky-600 to-cyan-500 bg-clip-text text-transparent dark:from-cyan-300 dark:to-sky-400">
-                tested and explained simply.
-              </span>
-            </h1>
-
-            <p className="prose-measure mt-5 text-base leading-relaxed text-ink-secondary sm:text-lg">
-              Independent hands-on tests of new AI models, agents, and open-source repos &mdash;
-              published daily on YouTube with full written notes, copyable prompts, and primary
-              sources.
-            </p>
-
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <AppLink
-                href={SITE.youtubeSubscribeUrl}
-                ariaLabel="Subscribe to Raj Varshith on YouTube"
-                className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg bg-ink px-5 text-sm font-semibold text-canvas shadow-token-sm transition-all hover:opacity-90 active:scale-[0.98]"
-              >
-                <YouTubeLogo className="h-4 w-[22px]" />
-                <span>Subscribe on YouTube</span>
-              </AppLink>
-
-              <AppLink
-                href={SITE.instagramUrl}
-                ariaLabel="Follow @rajvarshith.ai on Instagram"
-                className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg border border-line bg-surface px-5 text-sm font-semibold text-ink shadow-token-sm transition-colors hover:border-line-strong hover:bg-subtle active:scale-[0.98]"
-              >
-                <InstagramLogo className="h-[18px] w-[18px]" />
-                <span>Follow {SITE.instagramHandle}</span>
-              </AppLink>
-            </div>
-
-            <dl className="mt-9 flex flex-wrap items-baseline gap-x-7 gap-y-2 text-sm text-ink-muted">
-              <div className="flex items-baseline gap-2">
-                <dd className="key-num text-lg font-extrabold">{EPISODES.length}</dd>
-                <dt>published episodes</dt>
-              </div>
-              <span className="hidden text-line-strong sm:inline" aria-hidden="true">
-                /
-              </span>
-              <div className="flex items-baseline gap-2">
-                <dd className="key-num text-lg font-extrabold">{KEYWORD_ROUTES.length}</dd>
-                <dt>keyword shortcuts</dt>
-              </div>
-              <span className="hidden text-line-strong sm:inline" aria-hidden="true">
-                /
-              </span>
-              <div className="flex items-baseline gap-2">
-                <dd className="key-num text-lg font-extrabold">
-                  EP {formatEpisodeNumber(LATEST_EPISODE.number)}
-                </dd>
-                <dt>latest release</dt>
-              </div>
-            </dl>
-          </div>
-
-          {/* Video-first Latest Episode Feature inside the hero moment */}
-          <div className="mt-12 sm:mt-14">
-            <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-              <p className="text-xs font-semibold uppercase tracking-wider text-accent">
-                Latest Episode
-              </p>
-              <AppLink
-                href="/episodes"
-                onNavigate={onNavigate}
-                className="link-underline inline-flex min-h-[36px] items-center gap-1.5 text-sm font-medium text-ink-secondary hover:text-ink"
-              >
-                <span>All {EPISODES.length} episodes</span>
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </AppLink>
-            </div>
-            <EpisodeCard episode={LATEST_EPISODE} onNavigate={onNavigate} featured />
-          </div>
+                {cat}
+              </button>
+            );
+          })}
         </div>
-      </section>
 
-      <div className="mx-auto max-w-6xl space-y-20 px-5 pt-16 sm:px-8 sm:pt-20">
-        {/* Best Episodes */}
-        <section aria-labelledby="best-heading">
-          <div className="mb-8 flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-wider text-accent">
-                Featured Tests
-              </p>
-              <h2
-                id="best-heading"
-                className="mt-1.5 text-2xl font-bold tracking-[-0.025em] text-ink sm:text-3xl"
-              >
-                Best episodes to start with
-              </h2>
-            </div>
-            <AppLink
-              href="/episodes"
-              onNavigate={onNavigate}
-              className="link-underline inline-flex min-h-[40px] items-center gap-1.5 text-sm font-semibold text-ink-secondary hover:text-ink"
+        {/* Active filter notice */}
+        {(searchQuery.trim() || selectedCategory !== 'All') && (
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted">
+            <p>
+              Showing <span className="key-num font-bold">{filtered.length}</span> of{' '}
+              <span className="key-num font-bold">{EPISODES.length}</span> episodes
+              {searchQuery.trim() ? ` for "${searchQuery.trim()}"` : ''}
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                onSearchChange('');
+                setSelectedCategory('All');
+              }}
+              className="font-semibold text-accent hover:text-accent-hover"
             >
-              <span>Browse archive</span>
-              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </AppLink>
+              Clear filters
+            </button>
           </div>
+        )}
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {displayBest.map((ep) => (
-              <EpisodeCard key={ep.slug} episode={ep} onNavigate={onNavigate} />
-            ))}
-          </div>
+        {/* Video Grid */}
+        <section aria-label="Episodes video grid" className="mt-5">
+          {filtered.length > 0 ? (
+            <div className="grid grid-cols-1 gap-x-5 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
+              {filtered.map((ep) => (
+                <EpisodeCard key={ep.slug} episode={ep} onNavigate={onNavigate} />
+              ))}
+            </div>
+          ) : (
+            <div className="rounded-xl border border-line bg-surface px-6 py-14 text-center">
+              <p className="text-base font-bold text-ink">No episodes matched that search.</p>
+              <p className="mt-1.5 text-sm text-ink-muted">
+                Try another keyword or clear your filters.
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  onSearchChange('');
+                  setSelectedCategory('All');
+                }}
+                className="mt-5 inline-flex min-h-[42px] items-center rounded-lg border border-line bg-canvas px-4 text-sm font-semibold text-ink hover:border-line-strong"
+              >
+                Show all episodes
+              </button>
+            </div>
+          )}
         </section>
 
-        {/* Instagram Comment Keyword Shortcuts */}
-        <section aria-labelledby="keywords-heading" className="border-t border-line pt-14">
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-12 md:items-start">
-            <div className="md:col-span-5">
+        {/* Keyword Resource Shortcuts (clean companion strip) */}
+        <section aria-labelledby="keywords-heading" className="mt-16 border-t border-line pt-12">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
+            <div className="lg:col-span-4">
               <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-ink-muted">
                 <InstagramLogo className="h-3.5 w-3.5" />
                 <span>Instagram Shortcuts</span>
               </div>
               <h2
                 id="keywords-heading"
-                className="mt-2 text-2xl font-bold tracking-[-0.025em] text-ink"
+                className="mt-1.5 text-xl font-bold tracking-[-0.02em] text-ink"
               >
-                Jump straight to episode resources
+                Quick keyword links
               </h2>
-              <p className="prose-measure mt-2 text-sm leading-relaxed text-ink-muted">
-                Short paths shared in {SITE.instagramHandle} comment-keyword DMs. Each opens that
-                episode&rsquo;s verified links, repos, and copyable prompts directly.
+              <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">
+                Comment-keyword DMs from {SITE.instagramHandle} land directly on each episode&rsquo;s
+                resources, repos, and copyable prompts.
               </p>
             </div>
 
-            <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-token-sm md:col-span-7">
-              <ul className="divide-y divide-line">
-                {KEYWORD_ROUTES.map((item) => (
-                  <li key={item.keyword}>
-                    <AppLink
-                      href={item.path}
-                      onNavigate={onNavigate}
-                      className="flex min-h-[56px] items-center justify-between gap-4 px-5 py-3 transition-colors hover:bg-subtle"
-                    >
-                      <div className="min-w-0">
-                        <span className="font-mono text-sm font-semibold text-accent">
-                          {item.path}
-                        </span>
-                        <span className="mt-0.5 block truncate text-xs text-ink-muted">
-                          {item.episode.title}
-                        </span>
-                      </div>
-                      <span className="shrink-0 text-xs font-medium text-ink-muted">
-                        EP <span className="key-num font-bold">{formatEpisodeNumber(item.episode.number)}</span>{' '}
-                        &rarr;
-                      </span>
-                    </AppLink>
-                  </li>
-                ))}
-              </ul>
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 lg:col-span-8">
+              {KEYWORD_ROUTES.map((item) => (
+                <AppLink
+                  key={item.keyword}
+                  href={item.path}
+                  onNavigate={onNavigate}
+                  className="pub-card flex flex-col justify-between rounded-xl p-4"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono text-sm font-bold text-accent">{item.path}</span>
+                    <span className="text-xs font-medium text-ink-muted">
+                      EP <span className="key-num font-bold">{formatEpisodeNumber(item.episode.number)}</span>
+                    </span>
+                  </div>
+                  <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-ink-secondary">
+                    {item.episode.title}
+                  </p>
+                </AppLink>
+              ))}
             </div>
           </div>
         </section>
 
-        {/* Weekly Digest (small block, no fake form) */}
-        <EmailSignupSection />
+        {/* Weekly Digest Coming Soon (small block, no fake form) */}
+        <div className="mt-14">
+          <EmailSignupSection />
+        </div>
       </div>
     </div>
   );

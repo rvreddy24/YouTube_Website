@@ -50,6 +50,8 @@ export function App({ initialPath }: AppProps) {
     return '/';
   });
 
+  const [searchQuery, setSearchQuery] = useState('');
+
   const navigate = useCallback((href: string) => {
     if (typeof window === 'undefined') return;
     const [pathPart, hashPart] = href.split('#');
@@ -73,6 +75,17 @@ export function App({ initialPath }: AppProps) {
     }
   }, []);
 
+  const handleSearchSubmit = useCallback(
+    (q: string) => {
+      setSearchQuery(q);
+      const currentClean = normalizePathname(rawPath);
+      if (currentClean !== '/' && currentClean !== '/episodes') {
+        navigate('/episodes');
+      }
+    },
+    [rawPath, navigate]
+  );
+
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const handlePop = () => {
@@ -90,10 +103,22 @@ export function App({ initialPath }: AppProps) {
 
   const renderPage = () => {
     if (pathname === '/') {
-      return <HomePage onNavigate={navigate} />;
+      return (
+        <HomePage
+          onNavigate={navigate}
+          searchQuery={searchQuery}
+          onSearchChange={setSearchQuery}
+        />
+      );
     }
     if (pathname === '/episodes') {
-      return <EpisodesPage onNavigate={navigate} />;
+      return (
+        <EpisodesPage
+          onNavigate={navigate}
+          searchQuery={searchQuery}
+          onSearchChange={setSearchQuery}
+        />
+      );
     }
     if (pathname === '/resources') {
       return <ResourcesPage onNavigate={navigate} />;
@@ -143,7 +168,13 @@ export function App({ initialPath }: AppProps) {
       >
         Skip to main content
       </a>
-      <Navbar currentPath={pathname} onNavigate={navigate} />
+      <Navbar
+        currentPath={pathname}
+        onNavigate={navigate}
+        searchQuery={searchQuery}
+        onSearchChange={setSearchQuery}
+        onSearchSubmit={handleSearchSubmit}
+      />
       <main id="main-content" className="min-w-0 flex-1">
         {renderPage()}
       </main>

@@ -171,6 +171,14 @@ textarea:focus-visible {
   overflow: hidden;
 }
 
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
 /* Subtle entrance that never hides SSR content */
 @keyframes riseIn {
   from {
