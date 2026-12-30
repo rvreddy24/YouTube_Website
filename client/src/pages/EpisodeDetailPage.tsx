@@ -223,13 +223,11 @@ export function EpisodeDetailPage({
             )
           ) : (
             <div className="flex aspect-video flex-col items-center justify-center p-6 text-center">
-              <p className="font-mono text-sm font-bold text-cyan-300">
-                TODO: YouTube video ID pending
-              </p>
+              {/* TODO: Add youtubeId and youtubeUrl in client/src/data/episodes.json once published. */}
+              <p className="font-mono text-sm font-bold text-cyan-300">Video coming soon</p>
               <p className="mt-2 max-w-md text-sm text-slate-400">
-                Once this episode is published, add its <code className="text-slate-200">youtubeId</code> and{' '}
-                <code className="text-slate-200">youtubeUrl</code> to{' '}
-                <code className="text-slate-200">client/src/data/episodes.json</code>.
+                This episode video is not linked yet. Check back soon or subscribe on YouTube so
+                you don&rsquo;t miss it.
               </p>
             </div>
           )}

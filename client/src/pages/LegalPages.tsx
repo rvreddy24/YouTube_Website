@@ -139,10 +139,7 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
             </div>
           </div>
 
-          <p className="text-xs text-slate-400">
-            <strong className="text-slate-300">TODO (Owner):</strong> Add a media kit link or
-            booking link here if you publish one later.
-          </p>
+          {/* TODO: Add a media kit or booking link here if published later. */}
         </section>
 
         <SubscribeBanner onNavigate={onNavigate} />
@@ -173,11 +170,10 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white">2. Email Signup Status</h2>
+            <h2 className="text-xl font-bold text-white">2. Email Newsletter</h2>
             <p className="mt-2">
-              The email signup section on the homepage is currently a <strong>UI preview only</strong>
-              . Submitting an address in that field does <strong>not</strong> send, collect, or store
-              your email anywhere. This policy will be updated before any email provider is
+              We do not currently offer an email signup form and do not collect or store email
+              addresses on this site. This policy will be updated before any newsletter provider is
               connected.
             </p>
           </section>

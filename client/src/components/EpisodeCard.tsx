@@ -58,7 +58,8 @@ export function EpisodeCard({ episode, onNavigate, featured = false }: EpisodeCa
                 <p className="key-num text-4xl font-extrabold">
                   EP {formatEpisodeNumber(episode.number)}
                 </p>
-                <p className="mt-1 text-xs text-slate-400">TODO: YouTube thumbnail pending</p>
+                {/* TODO: Thumbnail renders once youtubeId is set in episodes.json */}
+                <p className="mt-1 text-xs text-slate-400">Video coming soon</p>
               </div>
             </div>
           )}
