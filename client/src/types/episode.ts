@@ -69,6 +69,8 @@ export interface SiteConfig {
   youtubeChannelId: string;
   instagramHandle: string;
   instagramUrl: string;
+  linkedinLabel: string;
+  linkedinUrl: string;
   contactEmail: string;
   creatorFullName: string;
 }

@@ -12,6 +12,8 @@ export const SITE: SiteConfig = {
   youtubeChannelId: 'UCeDtNrQPF7UbkFDUG4NZ4PA',
   instagramHandle: '@rajvarshith.ai',
   instagramUrl: 'https://www.instagram.com/rajvarshith.ai',
+  linkedinLabel: 'Aarav M. Reddy',
+  linkedinUrl: 'https://www.linkedin.com/in/aarav-m-reddy',
   contactEmail: 'rajvarshithreddy@gmail.com',
   creatorFullName: 'Raj Varshith Reddy Malgireddy',
 };

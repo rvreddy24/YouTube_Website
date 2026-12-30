@@ -1,7 +1,7 @@
 import { Mail } from 'lucide-react';
 import { SITE } from '../data/site';
 import { AppLink } from '../components/AppLink';
-import { InstagramLogo, YouTubeLogo } from '../components/BrandIcons';
+import { InstagramLogo, LinkedInLogo, YouTubeLogo } from '../components/BrandIcons';
 import { SubscribeBanner } from '../components/SubscribeBanner';
 
 interface LegalPageProps {
@@ -39,6 +39,16 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
             tier, what sits behind a paywall, what commercial license traps exist in bundled model
             weights, and which primary sources back each claim.
           </p>
+          <p className="prose-measure">
+            I also write on LinkedIn as{' '}
+            <AppLink
+              href={SITE.linkedinUrl}
+              className="font-semibold text-accent underline hover:text-accent-hover"
+            >
+              {SITE.linkedinLabel}
+            </AppLink>{' '}
+            &mdash; weekly AI Tool of the Week breakdowns.
+          </p>
 
           <dl className="grid grid-cols-1 gap-6 border-y border-line py-8 sm:grid-cols-3">
             <div>
@@ -64,30 +74,43 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
             </div>
           </dl>
 
-          <div className="flex flex-wrap items-center gap-3 pt-2">
-            <AppLink
-              href={SITE.youtubeSubscribeUrl}
-              ariaLabel="Subscribe to Raj Varshith on YouTube"
-              className="inline-flex min-h-[46px] items-center gap-2.5 rounded-lg bg-ink px-5 text-sm font-semibold text-canvas shadow-token-sm transition-opacity hover:opacity-90"
-            >
-              <YouTubeLogo className="h-4 w-[22px]" />
-              <span>Subscribe on YouTube</span>
-            </AppLink>
-            <AppLink
-              href={SITE.instagramUrl}
-              ariaLabel="Follow @rajvarshith.ai on Instagram"
-              className="inline-flex min-h-[46px] items-center gap-2 rounded-lg border border-line bg-surface px-4 text-sm font-semibold text-ink shadow-token-sm transition-colors hover:border-line-strong"
-            >
-              <InstagramLogo className="h-4 w-4" />
-              <span>{SITE.instagramHandle}</span>
-            </AppLink>
-            <a
-              href={`mailto:${SITE.contactEmail}`}
-              className="link-underline inline-flex min-h-[46px] items-center gap-1.5 px-2 text-sm font-medium text-accent hover:text-accent-hover"
-            >
-              <Mail className="h-4 w-4" aria-hidden="true" />
-              <span>{SITE.contactEmail}</span>
-            </a>
+          <div className="space-y-3 pt-2">
+            <h2 className="text-sm font-semibold uppercase tracking-wider text-ink-muted">
+              Connect
+            </h2>
+            <div className="flex flex-wrap items-center gap-3">
+              <AppLink
+                href={SITE.youtubeSubscribeUrl}
+                ariaLabel="Subscribe to Raj Varshith on YouTube"
+                className="inline-flex min-h-[46px] items-center gap-2.5 rounded-lg bg-ink px-5 text-sm font-semibold text-canvas shadow-token-sm transition-opacity hover:opacity-90"
+              >
+                <YouTubeLogo className="h-4 w-[22px]" />
+                <span>YouTube</span>
+              </AppLink>
+              <AppLink
+                href={SITE.instagramUrl}
+                ariaLabel="Follow @rajvarshith.ai on Instagram"
+                className="inline-flex min-h-[46px] items-center gap-2 rounded-lg border border-line bg-surface px-4 text-sm font-semibold text-ink shadow-token-sm transition-colors hover:border-line-strong"
+              >
+                <InstagramLogo className="h-4 w-4" />
+                <span>Instagram</span>
+              </AppLink>
+              <AppLink
+                href={SITE.linkedinUrl}
+                ariaLabel="Connect with Aarav M. Reddy on LinkedIn"
+                className="inline-flex min-h-[46px] items-center gap-2 rounded-lg border border-line bg-surface px-4 text-sm font-semibold text-ink shadow-token-sm transition-colors hover:border-line-strong"
+              >
+                <LinkedInLogo className="h-4 w-4" />
+                <span>LinkedIn</span>
+              </AppLink>
+              <a
+                href={`mailto:${SITE.contactEmail}`}
+                className="link-underline inline-flex min-h-[46px] items-center gap-1.5 px-2 text-sm font-medium text-accent hover:text-accent-hover"
+              >
+                <Mail className="h-4 w-4" aria-hidden="true" />
+                <span>{SITE.contactEmail}</span>
+              </a>
+            </div>
           </div>
         </section>
 
@@ -148,6 +171,7 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
           <div className="flex flex-wrap items-center gap-3 border-t border-line pt-6">
             <AppLink
               href={SITE.youtubeUrl}
+              ariaLabel="YouTube channel @rv_reddy"
               className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-line bg-surface px-4 text-sm font-medium text-ink shadow-token-sm hover:border-line-strong"
             >
               <YouTubeLogo className="h-3.5 w-5" />
@@ -155,10 +179,19 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
             </AppLink>
             <AppLink
               href={SITE.instagramUrl}
+              ariaLabel="Instagram @rajvarshith.ai"
               className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-line bg-surface px-4 text-sm font-medium text-ink shadow-token-sm hover:border-line-strong"
             >
               <InstagramLogo className="h-4 w-4" />
               <span>Instagram ({SITE.instagramHandle})</span>
+            </AppLink>
+            <AppLink
+              href={SITE.linkedinUrl}
+              ariaLabel="LinkedIn Aarav M. Reddy"
+              className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-line bg-surface px-4 text-sm font-medium text-ink shadow-token-sm hover:border-line-strong"
+            >
+              <LinkedInLogo className="h-4 w-4" />
+              <span>LinkedIn ({SITE.linkedinLabel})</span>
             </AppLink>
           </div>
 

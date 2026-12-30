@@ -1,7 +1,7 @@
 import { Mail } from 'lucide-react';
 import { KEYWORD_ROUTES, SITE } from '../data/site';
 import { AppLink } from './AppLink';
-import { InstagramLogo, YouTubeLogo } from './BrandIcons';
+import { InstagramLogo, LinkedInLogo, YouTubeLogo } from './BrandIcons';
 
 const COPYRIGHT_YEAR = new Date().getFullYear();
 
@@ -56,6 +56,14 @@ export function Footer({ onNavigate }: FooterProps) {
               >
                 <InstagramLogo className="h-4 w-4" />
                 <span>{SITE.instagramHandle}</span>
+              </AppLink>
+              <AppLink
+                href={SITE.linkedinUrl}
+                ariaLabel="Connect with Aarav M. Reddy on LinkedIn"
+                className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-line bg-surface px-3.5 text-sm font-medium text-ink shadow-token-sm transition-colors hover:border-line-strong"
+              >
+                <LinkedInLogo className="h-4 w-4" />
+                <span>LinkedIn</span>
               </AppLink>
             </div>
           </div>
