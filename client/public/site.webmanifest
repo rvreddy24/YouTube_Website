@@ -1,6 +1,6 @@
 {
-  "name": "rajvarshith.com Studio",
-  "short_name": "rajvarshith.com",
+  "name": "Raj Varshith — Daily AI",
+  "short_name": "Raj Varshith",
   "icons": [
     {
       "src": "/favicon-192x192.png",
@@ -13,8 +13,8 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#0f172a",
-  "background_color": "#0f172a",
+  "theme_color": "#060A14",
+  "background_color": "#060A14",
   "display": "standalone",
   "start_url": "/"
 }

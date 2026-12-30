@@ -1,238 +1,39 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
-    <!-- Standard & Google Search Favicons (Multi-resolution 48px square standard) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>rajvarshith.com | Online PDF, Audio &amp; Calculator Studio</title>
+    <meta name="theme-color" content="#060a14" />
+    <title>Raj Varshith — Daily AI, tested and explained simply.</title>
+    <meta name="description" content="Official hub for the Raj Varshith (@rv_reddy) YouTube channel and @rajvarshith.ai Instagram. Watch daily hands-on AI tests and grab free prompts, repos, and cheat sheets." />
     <link rel="canonical" href="https://rajvarshith.com/" />
     <meta name="robots" content="index, follow" />
-    <meta name="description" content="All-in-one web workstation for PDF &amp; Office documents, biometric image preparation, studio audio and video editing, and financial, health, and scientific calculators. Free, fast, and privacy-focused." />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="rajvarshith.com" />
+    <meta property="og:site_name" content="Raj Varshith" />
     <meta property="og:url" content="https://rajvarshith.com/" />
-    <meta property="og:title" content="rajvarshith.com | Online PDF, Audio &amp; Calculator Studio" />
-    <meta property="og:description" content="All-in-one web workstation for PDF &amp; Office documents, biometric image preparation, studio audio and video editing, and financial, health, and scientific calculators." />
-    <meta property="og:image" content="https://rajvarshith.com/rv-banner.png" />
+    <meta property="og:title" content="Raj Varshith — Daily AI, tested and explained simply." />
+    <meta property="og:description" content="Official hub for the Raj Varshith (@rv_reddy) YouTube channel and @rajvarshith.ai Instagram. Watch daily hands-on AI tests and grab free prompts, repos, and cheat sheets." />
+    <meta property="og:image" content="https://rajvarshith.com/rv-banner-dark.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="rajvarshith.com | Online PDF, Audio &amp; Calculator Studio" />
-    <meta name="twitter:description" content="All-in-one web workstation for PDF &amp; Office documents, biometric image preparation, studio audio and video editing, and financial, health, and scientific calculators." />
-    <meta name="twitter:image" content="https://rajvarshith.com/rv-banner.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Dancing+Script:wght@600&family=Great+Vibes&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript>
-      <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Dancing+Script:wght@600&family=Great+Vibes&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
-    </noscript>
-    <!-- Theme Flash Prevention & Theme-Aware Pre-render Shell Styling -->
-    <script>
-      (function() {
-        try {
-          var saved = localStorage.getItem('rv_theme');
-          var isDark = saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-          if (isDark) {
-            document.documentElement.classList.add('dark');
-            document.documentElement.style.colorScheme = 'dark';
-          } else {
-            document.documentElement.classList.remove('dark');
-            document.documentElement.style.colorScheme = 'light';
-          }
-        } catch (e) {}
-      })();
-    </script>
-    <style>
-      .seo-shell {
-        --shell-bg: #f8fafc;
-        --shell-nav: rgba(255, 255, 255, 0.95);
-        --shell-card: #ffffff;
-        --shell-border: #e2e8f0;
-        --shell-text: #0f172a;
-        --shell-muted: #475569;
-        background-color: var(--shell-bg);
-        color: var(--shell-muted);
-        font-family: system-ui, -apple-system, sans-serif;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-      }
-      html.dark .seo-shell {
-        --shell-bg: #020617;
-        --shell-nav: rgba(15, 23, 42, 0.95);
-        --shell-card: #0f172a;
-        --shell-border: #1e293b;
-        --shell-text: #f8fafc;
-        --shell-muted: #94a3b8;
-      }
-      .seo-nav {
-        height: 64px;
-        background: var(--shell-nav);
-        border-bottom: 1px solid var(--shell-border);
-        display: flex;
-        align-items: center;
-        padding: 0 1.5rem;
-      }
-      .seo-nav-brand {
-        max-width: 1280px;
-        width: 100%;
-        margin: 0 auto;
-        font-weight: 800;
-        font-size: 1rem;
-        color: var(--shell-text);
-      }
-      .seo-card {
-        background: var(--shell-card);
-        border: 1px solid var(--shell-border);
-        border-radius: 1rem;
-        padding: 1.5rem;
-        color: var(--shell-muted);
-        margin-bottom: 1.25rem;
-      }
-      .seo-heading {
-        color: var(--shell-text);
-      }
-      .seo-footer {
-        margin-top: auto;
-        border-top: 1px solid var(--shell-border);
-        background: var(--shell-nav);
-        padding: 1.5rem;
-        font-size: 0.85rem;
-      }
-      .seo-footer-inner {
-        max-width: 1280px;
-        margin: 0 auto;
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 1rem;
-      }
-    </style>
-    <!-- Google AdSense -->
-    <meta name="google-adsense-account" content="ca-pub-9934191239980070" />
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9934191239980070" crossorigin="anonymous"></script>
+    <meta name="twitter:title" content="Raj Varshith — Daily AI, tested and explained simply." />
+    <meta name="twitter:description" content="Official hub for the Raj Varshith (@rv_reddy) YouTube channel and @rajvarshith.ai Instagram." />
+    <meta name="twitter:image" content="https://rajvarshith.com/rv-banner-dark.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!--ssr-head-->
   </head>
-  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen selection:bg-indigo-500 selection:text-white antialiased font-sans">
-    <div id="root">
-      <!-- Theme-Aware Semantic Pre-rendered Content for Instant Smooth First Paint & Search/AdSense Crawlers -->
-      <div class="seo-shell">
-        <div class="seo-nav">
-          <div class="seo-nav-brand" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
-            <a href="/" style="color:inherit;text-decoration:none;">rajvarshith<span style="color:#f97316">.com</span></a>
-            <nav style="display:flex;gap:1rem;font-size:0.8rem;font-weight:600;flex-wrap:wrap;" aria-label="Primary Navigation">
-              <a href="/pdf" style="color:inherit;text-decoration:none;">PDF</a>
-              <a href="/image" style="color:inherit;text-decoration:none;">Image</a>
-              <a href="/audio" style="color:inherit;text-decoration:none;">Audio</a>
-              <a href="/video" style="color:inherit;text-decoration:none;">Video</a>
-              <a href="/calc" style="color:inherit;text-decoration:none;">Calculators</a>
-              <a href="/guides" style="color:inherit;text-decoration:none;">Guides</a>
-              <a href="/about" style="color:inherit;text-decoration:none;">About</a>
-            </nav>
-          </div>
-        </div>
-        <header style="max-width: 1280px; margin: 0 auto; padding: 3rem 1.5rem 1.5rem; text-align: center;">
-          <h1 class="seo-heading" style="font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem;">
-            Everything You Need to Edit, Convert &amp; Compute
-          </h1>
-          <p id="seo-subtitle" style="font-size: 0.95rem; max-width: 740px; margin: 0 auto; line-height: 1.6;">
-            All-in-one browser workstation for PDF &amp; Office documents, biometric passport photos and Target KB image compression, high-bitrate audio cutting, 9:16 video reframing, and financial, health &amp; scientific calculators.
-          </p>
-        </header>
-
-        <main id="seo-main" style="max-width: 1280px; width: 100%; margin: 0 auto; padding: 1rem 1.5rem; line-height: 1.6;">
-          <!-- Core Suites Section -->
-          <section style="margin-bottom: 2rem;">
-            <h2 class="seo-heading" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1.25rem;">
-              Specialized Digital Workstations
-            </h2>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
-              <article class="seo-card">
-                <h3 style="font-size: 1.125rem; font-weight: 700; color: #ef4444; margin-top: 0;">
-                  <a href="/pdf" style="color:inherit;text-decoration:none;">1. PDF &amp; Office Workstation</a>
-                </h3>
-                <p>Complete 33-tool suite for managing documents: 31 tools run 100% locally in your browser, while 256-bit AES PDF encryption tools execute over encrypted HTTPS with immediate deletion.</p>
-                <ul style="padding-left: 1.25rem; font-size: 0.875rem;">
-                  <li><strong>Merge &amp; Split PDF:</strong> Combine reports or extract pages locally with custom visual ordering.</li>
-                  <li><strong>Lossless Compress &amp; Repair:</strong> Object-stream compression preserving vector fonts plus xref repair.</li>
-                  <li><strong>Word / Excel / PPT Conversions:</strong> Convert Office files cleanly to and from PDF inside your browser.</li>
-                  <li><strong>OCR &amp; AES-256 Encryption:</strong> Browser Tesseract OCR plus QPDF 256-bit AES PDF encryption for files you own or manage.</li>
-                </ul>
-              </article>
-
-              <article class="seo-card">
-                <h3 style="font-size: 1.125rem; font-weight: 700; color: #10b981; margin-top: 0;">
-                  <a href="/image" style="color:inherit;text-decoration:none;">2. Image Studio &amp; Exam Portal Prep</a>
-                </h3>
-                <p>22 precision HTML5 Canvas graphic tools executing 100% locally in your browser for passports, recruitment portals, and clean photography assets.</p>
-                <ul style="padding-left: 1.25rem; font-size: 0.875rem;">
-                  <li><strong>Target KB Compressor:</strong> Exact 20KB, 50KB, or 100KB sizing via binary-search optimization.</li>
-                  <li><strong>Biometric Passport &amp; Sign Merge:</strong> Multi-country 300 DPI presets, DoP banners, and 4&times;6 print sheets.</li>
-                  <li><strong>Background Remover &amp; PNG Maker:</strong> Perimeter flood-fill alpha cutouts with color de-fringing.</li>
-                  <li><strong>Redaction &amp; Metadata Stripper:</strong> Censor sensitive IDs and wipe embedded GPS EXIF tags locally.</li>
-                </ul>
-              </article>
-
-              <article class="seo-card">
-                <h3 style="font-size: 1.125rem; font-weight: 700; color: #8b5cf6; margin-top: 0;">
-                  <a href="/audio" style="color:inherit;text-decoration:none;">3. Audio &amp; Video Production Suite</a>
-                </h3>
-                <p>Studio multimedia tools pairing local Web Audio waveform previews with encrypted HTTPS FFmpeg processing (up to 95 MB; temporary files automatically purged within 30 minutes).</p>
-                <ul style="padding-left: 1.25rem; font-size: 0.875rem;">
-                  <li><strong>Waveform Cutter &amp; Merger:</strong> Millisecond zoomable trim markers, fades, and multi-track crossfades.</li>
-                  <li><strong>320 kbps High-Bitrate Export:</strong> Convert MP3, WAV PCM, FLAC, AAC, M4A, OPUS, and OGG.</li>
-                  <li><strong>Video Trimmer &amp; 9:16 Shorts:</strong> Reframe landscape footage into vertical mobile aspect ratios.</li>
-                  <li><strong>Soft Limiting &amp; EBU R128:</strong> Boost quiet recordings cleanly without digital clipping.</li>
-                </ul>
-              </article>
-
-              <article class="seo-card">
-                <h3 style="font-size: 1.125rem; font-weight: 700; color: #f97316; margin-top: 0;">
-                  <a href="/calc" style="color:inherit;text-decoration:none;">4. Financial, Health &amp; Scientific Calculators</a>
-                </h3>
-                <p>22 transparent client-side calculation engines built directly on published actuarial, clinical, and mathematical formulas.</p>
-                <ul style="padding-left: 1.25rem; font-size: 0.875rem;">
-                  <li><strong>Mortgage &amp; Loan EMIs:</strong> French amortization schedules and trade-in auto tax logic.</li>
-                  <li><strong>Compound Interest &amp; Retirement:</strong> Multi-frequency yield growth and 4% safe withdrawal planning.</li>
-                  <li><strong>BMI, BMR &amp; Body Fat:</strong> Mifflin-St Jeor, Harris-Benedict, and US Navy Hodgdon models.</li>
-                  <li><strong>Scientific LCD &amp; Statistics:</strong> Trig, nth-roots, Euclidean fractions, variance, and crypto RNG.</li>
-                </ul>
-              </article>
-            </div>
-          </section>
-
-          <section class="seo-card">
-            <h2 class="seo-heading" style="font-size: 1.25rem; font-weight: 700; margin-top: 0;">
-              Technical Guides &amp; Transparent Privacy Architecture
-            </h2>
-            <p style="font-size: 0.9rem;">
-              At <strong class="seo-heading">rajvarshith.com</strong>, 31 PDF tools, all 22 Image Studio tools, and all 22 Calculators run 100% inside your browser sandbox using HTML5 Canvas, JavaScript, and WebAssembly with zero file uploads. Audio Studio, Video Studio, and QPDF 256-bit AES PDF encryption transmit over TLS 1.3 HTTPS to isolated temporary storage (encrypted PDF files delete immediately upon download; Audio/Video temp files purge automatically within 30 minutes). Explore our technical documentation on <a href="/guides/target-kb-exam-photos" style="color:#f97316;">Biometric Passport &amp; Target KB Compression</a>, <a href="/guides/pdf-compression-and-aes-security" style="color:#f97316;">Lossless PDF &amp; AES-256 Encryption</a>, <a href="/guides/audio-bitrates-and-waveform-editing" style="color:#f97316;">320 kbps Audio &amp; Loudness Normalization</a>, <a href="/guides/mortgage-amortization-and-compound-interest" style="color:#f97316;">Mortgage &amp; Compound Interest Math</a>, <a href="/guides/client-side-wasm-privacy-architecture" style="color:#f97316;">Browser Privacy Architecture</a>, and <a href="/guides/vertical-video-9-16-shorts-guide" style="color:#f97316;">9:16 Vertical Shorts Reframing</a>.
-            </p>
-          </section>
-        </main>
-
-        <footer id="seo-footer" class="seo-footer" aria-label="Site Footer">
-          <div class="seo-footer-inner">
-            <span>&copy; 2026 <strong class="seo-heading">rajvarshith.com</strong> &mdash; Engineered by Raj Varshith Reddy Malgireddy</span>
-            <nav style="display:flex;flex-wrap:wrap;gap:1rem;" aria-label="Legal and Documentation Links">
-              <a href="/guides" style="color:#f97316;text-decoration:none;">Guides</a>
-              <a href="/about" style="color:#f97316;text-decoration:none;">About Us</a>
-              <a href="/contact" style="color:#f97316;text-decoration:none;">Contact</a>
-              <a href="/privacy-policy" style="color:#f97316;text-decoration:none;">Privacy Policy</a>
-              <a href="/terms" style="color:#f97316;text-decoration:none;">Terms of Service</a>
-              <a href="/security" style="color:#f97316;text-decoration:none;">Security</a>
-              <a href="/disclaimer" style="color:#f97316;text-decoration:none;">Disclaimer</a>
-              <a href="mailto:rajvarshithreddy@gmail.com" style="color:#f97316;text-decoration:none;">rajvarshithreddy@gmail.com</a>
-            </nav>
-          </div>
-        </footer>
-      </div>
-    </div>
+  <body class="bg-[#060a14] text-slate-100 antialiased">
+    <div id="root"><!--ssr-outlet--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
