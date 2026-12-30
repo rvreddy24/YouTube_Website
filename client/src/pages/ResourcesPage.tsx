@@ -1,10 +1,5 @@
-import { ArrowRight, ExternalLink, FolderOpen, Play } from 'lucide-react';
-import {
-  CATEGORY_THEMES,
-  EPISODES,
-  formatEpisodeDate,
-  formatEpisodeNumber,
-} from '../data/site';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { EPISODES, formatEpisodeDate, formatEpisodeNumber } from '../data/site';
 import { AppLink } from '../components/AppLink';
 import { CopyBlock } from '../components/CopyBlock';
 import { SubscribeBanner } from '../components/SubscribeBanner';
@@ -18,172 +13,151 @@ export function ResourcesPage({ onNavigate }: ResourcesPageProps) {
   const totalPrompts = EPISODES.reduce((sum, ep) => sum + ep.prompts.length, 0);
 
   return (
-    <div className="mx-auto max-w-6xl space-y-10 px-4 py-10 sm:px-6 sm:py-14">
-      <header className="max-w-3xl">
-        <p className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-300">
-          Resource Library
-        </p>
-        <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-          Repos, Prompts &amp; Cheat Sheets
+    <div className="mx-auto max-w-5xl space-y-12 px-5 py-12 sm:px-8 sm:py-16">
+      <header className="prose-measure">
+        <p className="text-xs font-semibold text-cyan-400">Resource index</p>
+        <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.025em] text-white sm:text-4xl">
+          Repos, prompts &amp; cheat sheets
         </h1>
         <p className="mt-3 text-base leading-relaxed text-slate-300">
           Every verified link, GitHub repository, copyable prompt, and cheat sheet from the channel,
-          grouped by episode. Always re-check live license files and pricing before commercial use.
+          grouped by episode. Re-check live license files and pricing before commercial use.
         </p>
 
-        <dl className="mt-6 flex flex-wrap gap-8 border-t border-slate-800/80 pt-5">
-          <div>
-            <dt className="text-xs text-slate-400">Episodes</dt>
-            <dd className="key-num mt-0.5 text-2xl font-extrabold">{EPISODES.length}</dd>
+        <dl className="mt-6 flex flex-wrap items-baseline gap-x-7 gap-y-2 border-t border-slate-800 pt-4 text-sm text-slate-400">
+          <div className="flex items-baseline gap-1.5">
+            <dd className="key-num font-bold">{EPISODES.length}</dd>
+            <dt>episodes</dt>
           </div>
-          <div>
-            <dt className="text-xs text-slate-400">Verified Links</dt>
-            <dd className="key-num mt-0.5 text-2xl font-extrabold">{totalLinks}</dd>
+          <div className="flex items-baseline gap-1.5">
+            <dd className="key-num font-bold">{totalLinks}</dd>
+            <dt>links</dt>
           </div>
-          <div>
-            <dt className="text-xs text-slate-400">Prompts &amp; Cheat Sheets</dt>
-            <dd className="key-num mt-0.5 text-2xl font-extrabold">{totalPrompts}</dd>
+          <div className="flex items-baseline gap-1.5">
+            <dd className="key-num font-bold">{totalPrompts}</dd>
+            <dt>prompts &amp; sheets</dt>
           </div>
         </dl>
       </header>
 
-      {/* Quick jump pills */}
-      <nav aria-label="Jump to episode resources" className="flex flex-wrap gap-2">
+      {/* Simple jump index */}
+      <nav
+        aria-label="Jump to episode resources"
+        className="flex flex-wrap gap-x-5 gap-y-2 border-y border-slate-800 py-3 text-sm"
+      >
         {EPISODES.map((ep) => (
           <a
             key={ep.slug}
             href={`#ep-${ep.number}`}
-            className="inline-flex min-h-[42px] items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900/90 px-3.5 text-xs font-semibold text-slate-200 transition hover:border-cyan-400/70 hover:text-white"
+            className="inline-flex min-h-[36px] items-center gap-1.5 text-slate-300 transition-colors hover:text-cyan-400"
           >
-            <span className="key-num">EP {formatEpisodeNumber(ep.number)}</span>
+            <span>
+              EP <span className="key-num">{formatEpisodeNumber(ep.number)}</span>
+            </span>
             {ep.keyword && (
-              <span className="rounded bg-cyan-950 px-1.5 py-0.5 font-mono text-[10px] text-cyan-300">
-                {ep.keyword}
-              </span>
+              <span className="font-mono text-xs text-slate-500">/{ep.keyword.toLowerCase()}</span>
             )}
           </a>
         ))}
       </nav>
 
-      <div className="space-y-8">
-        {EPISODES.map((ep) => {
-          const theme = CATEGORY_THEMES[ep.category];
-          return (
-            <section
-              key={ep.slug}
-              id={`ep-${ep.number}`}
-              className="surface-card scroll-mt-24 overflow-hidden rounded-2xl"
-            >
-              <div className={`h-1 w-full bg-gradient-to-r ${theme.bar}`} />
-              <div className="space-y-6 p-5 sm:p-7">
-                <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
-                  <div className="min-w-0 max-w-3xl">
-                    <div className="flex flex-wrap items-center gap-2 text-xs">
-                      <span className="key-num rounded-md bg-slate-900 px-2 py-1 font-bold ring-1 ring-slate-700">
-                        EP {formatEpisodeNumber(ep.number)}
-                      </span>
-                      <span
-                        className={`rounded-full border ${theme.border} bg-slate-900 px-2.5 py-0.5 font-medium ${theme.text}`}
+      {/* Grouped lists */}
+      <div className="divide-y divide-slate-800">
+        {EPISODES.map((ep) => (
+          <section key={ep.slug} id={`ep-${ep.number}`} className="scroll-mt-24 py-12 first:pt-2">
+            <div className="flex flex-col gap-3 md:flex-row md:items-baseline md:justify-between">
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-slate-400">
+                  <span className="font-semibold text-slate-200">
+                    EP <span className="key-num">{formatEpisodeNumber(ep.number)}</span>
+                  </span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>{ep.category}</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <time dateTime={ep.date}>{formatEpisodeDate(ep.date)}</time>
+                  {ep.keyword && (
+                    <>
+                      <span aria-hidden="true">&middot;</span>
+                      <AppLink
+                        href={`/${ep.keyword.toLowerCase()}`}
+                        onNavigate={onNavigate}
+                        className="font-mono text-cyan-400 hover:text-cyan-300"
                       >
-                        {ep.category}
+                        /{ep.keyword.toLowerCase()}
+                      </AppLink>
+                    </>
+                  )}
+                </div>
+                <h2 className="mt-2 text-xl font-bold tracking-[-0.015em] text-white sm:text-2xl">
+                  <AppLink
+                    href={`/episodes/${ep.slug}`}
+                    onNavigate={onNavigate}
+                    className="transition-colors hover:text-cyan-300"
+                  >
+                    {ep.title}
+                  </AppLink>
+                </h2>
+              </div>
+
+              <div className="flex shrink-0 items-center gap-4 text-sm">
+                {ep.youtubeUrl && (
+                  <AppLink
+                    href={ep.youtubeUrl}
+                    className="inline-flex min-h-[40px] items-center gap-1 text-slate-300 transition-colors hover:text-white"
+                  >
+                    Watch
+                    <ArrowUpRight className="h-3.5 w-3.5 text-slate-500" aria-hidden="true" />
+                  </AppLink>
+                )}
+                <AppLink
+                  href={`/episodes/${ep.slug}`}
+                  onNavigate={onNavigate}
+                  className="inline-flex min-h-[40px] items-center gap-1 font-medium text-cyan-400 transition-colors hover:text-cyan-300"
+                >
+                  Notes
+                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </AppLink>
+              </div>
+            </div>
+
+            <ul className="mt-5 divide-y divide-slate-800/80 border-t border-slate-800/80">
+              {ep.resources.map((res) => (
+                <li key={res.url + res.label}>
+                  <AppLink
+                    href={res.url}
+                    className="group flex min-h-[46px] items-start justify-between gap-4 py-3 text-sm transition-colors hover:text-cyan-300"
+                  >
+                    <div className="min-w-0">
+                      <span className="font-medium text-slate-100 group-hover:text-cyan-300">
+                        {res.label}
                       </span>
-                      <time dateTime={ep.date} className="text-slate-400">
-                        {formatEpisodeDate(ep.date)}
-                      </time>
-                      {ep.keyword && (
-                        <AppLink
-                          href={`/${ep.keyword.toLowerCase()}`}
-                          onNavigate={onNavigate}
-                          className="rounded-md border border-cyan-400/35 bg-cyan-950/60 px-2 py-0.5 font-mono font-bold text-cyan-200 hover:border-cyan-300"
-                        >
-                          /{ep.keyword.toLowerCase()}
-                        </AppLink>
+                      {res.note && (
+                        <span className="mt-0.5 block text-xs text-slate-400">{res.note}</span>
                       )}
                     </div>
-                    <h2 className="mt-2.5 text-xl font-bold text-white sm:text-2xl">
-                      <AppLink
-                        href={`/episodes/${ep.slug}`}
-                        onNavigate={onNavigate}
-                        className="hover:text-cyan-200"
-                      >
-                        {ep.title}
-                      </AppLink>
-                    </h2>
-                  </div>
+                    <ArrowUpRight
+                      className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-500 group-hover:text-cyan-400"
+                      aria-hidden="true"
+                    />
+                  </AppLink>
+                </li>
+              ))}
+            </ul>
 
-                  <div className="flex shrink-0 flex-wrap gap-2">
-                    {ep.youtubeUrl && (
-                      <AppLink
-                        href={ep.youtubeUrl}
-                        className="inline-flex min-h-[42px] items-center gap-1.5 rounded-xl bg-white px-3.5 text-xs font-bold text-[#060a14] hover:bg-slate-200"
-                      >
-                        <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
-                        Watch
-                      </AppLink>
-                    )}
-                    <AppLink
-                      href={`/episodes/${ep.slug}`}
-                      onNavigate={onNavigate}
-                      className="inline-flex min-h-[42px] items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3.5 text-xs font-semibold text-slate-100 hover:border-cyan-400/60"
-                    >
-                      Full Notes
-                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                    </AppLink>
-                  </div>
-                </div>
-
-                {/* Links */}
-                <div>
-                  <h3 className="mb-3 flex items-center gap-1.5 text-sm font-semibold text-slate-200">
-                    <FolderOpen className="h-4 w-4 text-cyan-300" aria-hidden="true" />
-                    Links &amp; Repositories
-                  </h3>
-                  <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-                    {ep.resources.map((res) => (
-                      <AppLink
-                        key={res.url + res.label}
-                        href={res.url}
-                        className="group flex min-w-0 items-start justify-between gap-2 rounded-xl border border-slate-800 bg-[#050914] p-3.5 text-sm transition hover:border-cyan-400/60"
-                      >
-                        <div className="min-w-0">
-                          <p className="break-words font-semibold text-slate-100 group-hover:text-cyan-200">
-                            {res.label}
-                          </p>
-                          {res.note && (
-                            <p className="mt-1 text-xs text-slate-400">{res.note}</p>
-                          )}
-                        </div>
-                        <ExternalLink
-                          className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-500 group-hover:text-cyan-300"
-                          aria-hidden="true"
-                        />
-                      </AppLink>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Prompts */}
-                {ep.prompts.length > 0 && (
-                  <div className="space-y-3">
-                    <h3 className="text-sm font-semibold text-slate-200">
-                      Prompts &amp; Cheat Sheets
-                    </h3>
-                    <div className="space-y-3">
-                      {ep.prompts.map((prompt) => (
-                        <CopyBlock
-                          key={prompt.title}
-                          title={prompt.title}
-                          content={prompt.content}
-                          note={prompt.note}
-                        />
-                      ))}
-                    </div>
-                  </div>
-                )}
+            {ep.prompts.length > 0 && (
+              <div className="mt-6 space-y-4">
+                {ep.prompts.map((prompt) => (
+                  <CopyBlock
+                    key={prompt.title}
+                    title={prompt.title}
+                    content={prompt.content}
+                    note={prompt.note}
+                  />
+                ))}
               </div>
-            </section>
-          );
-        })}
+            )}
+          </section>
+        ))}
       </div>
 
       <SubscribeBanner onNavigate={onNavigate} />

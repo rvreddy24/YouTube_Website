@@ -1,5 +1,4 @@
-import { Mail, Play } from 'lucide-react';
-import { InstagramIcon } from '../components/InstagramIcon';
+import { ArrowUpRight } from 'lucide-react';
 import { SITE } from '../data/site';
 import { AppLink } from '../components/AppLink';
 import { SubscribeBanner } from '../components/SubscribeBanner';
@@ -14,71 +13,68 @@ const UPDATED_DATE = 'December 30, 2026';
 export function LegalPage({ page, onNavigate }: LegalPageProps) {
   if (page === 'about') {
     return (
-      <div className="mx-auto max-w-4xl space-y-10 px-4 py-10 sm:px-6 sm:py-14">
-        <header className="space-y-3">
-          <p className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-300">
-            About the Channel
-          </p>
-          <h1 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+      <div className="mx-auto max-w-3xl space-y-12 px-5 py-12 sm:px-8 sm:py-16">
+        <header>
+          <p className="text-xs font-semibold text-cyan-400">About</p>
+          <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.025em] text-white sm:text-4xl">
             About {SITE.channelName}
           </h1>
-          <p className="text-lg leading-relaxed text-slate-300">
+          <p className="prose-measure mt-4 text-lg leading-relaxed text-slate-300">
             {SITE.tagline} Built for working professionals who want honest tests, clear limits, and
             zero wasted time.
           </p>
         </header>
 
-        <section className="surface-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-300 sm:p-8 sm:text-base">
-          <p>
-            <strong className="text-white">{SITE.siteName}</strong> is the official companion site
-            for the <strong className="text-white">{SITE.channelName}</strong> YouTube channel (
-            {SITE.youtubeHandle}) and Instagram account ({SITE.instagramHandle}).
+        <section className="space-y-5 border-t border-slate-800 pt-10 text-[15px] leading-[1.75] text-slate-300">
+          <p className="prose-measure">
+            <strong className="font-semibold text-white">{SITE.siteName}</strong> is the official
+            companion site for the <strong className="font-semibold text-white">{SITE.channelName}</strong>{' '}
+            YouTube channel ({SITE.youtubeHandle}) and Instagram account ({SITE.instagramHandle}).
           </p>
-          <p>
+          <p className="prose-measure">
             Every episode takes one new AI model, open-source repository, or agent workflow and
-            tests it against practical real-world tasks — showing what actually works on a free
-            tier, what is paywalled, what license traps exist before monetizing, and what primary
-            sources back each claim.
+            tests it against practical real-world tasks &mdash; showing what actually works on a
+            free tier, what is paywalled, what license traps exist before monetizing, and what
+            primary sources back each claim.
           </p>
 
-          <div className="grid grid-cols-1 gap-4 pt-2 sm:grid-cols-3">
-            <div className="rounded-xl border border-slate-800 bg-[#050914] p-4">
-              <p className="font-semibold text-white">Hands-On First</p>
-              <p className="mt-1 text-xs text-slate-400">
-                Real tests and clear disclosure whenever a feature was not yet live for direct
+          <dl className="grid grid-cols-1 gap-6 border-y border-slate-800 py-7 sm:grid-cols-3">
+            <div>
+              <dt className="text-sm font-semibold text-white">Hands-on first</dt>
+              <dd className="mt-1.5 text-sm leading-relaxed text-slate-400">
+                Real tests and plain disclosure whenever a feature was not yet live for direct
                 access.
-              </p>
+              </dd>
             </div>
-            <div className="rounded-xl border border-slate-800 bg-[#050914] p-4">
-              <p className="font-semibold text-white">Primary Sources</p>
-              <p className="mt-1 text-xs text-slate-400">
-                Every episode links directly to official docs, system cards, GitHub licenses, and
-                research papers.
-              </p>
+            <div>
+              <dt className="text-sm font-semibold text-white">Primary sources</dt>
+              <dd className="mt-1.5 text-sm leading-relaxed text-slate-400">
+                Direct links to official docs, system cards, GitHub licenses, and research papers.
+              </dd>
             </div>
-            <div className="rounded-xl border border-slate-800 bg-[#050914] p-4">
-              <p className="font-semibold text-white">No Face, No Filler</p>
-              <p className="mt-1 text-xs text-slate-400">
-                Clean, visual explainers with synthetic narration (Kokoro TTS) disclosed on every
+            <div>
+              <dt className="text-sm font-semibold text-white">No filler</dt>
+              <dd className="mt-1.5 text-sm leading-relaxed text-slate-400">
+                Faceless visual explainers with synthetic narration (Kokoro TTS) disclosed on every
                 episode.
-              </p>
+              </dd>
             </div>
-          </div>
+          </dl>
 
-          <div className="flex flex-wrap gap-3 pt-3">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-2 text-sm">
             <AppLink
               href={SITE.youtubeSubscribeUrl}
-              className="inline-flex min-h-[46px] items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 via-indigo-500 to-violet-500 px-5 text-sm font-bold text-white"
+              className="btn-subscribe inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-5 font-semibold"
             >
-              <Play className="h-4 w-4 fill-current" aria-hidden="true" />
               Subscribe on YouTube
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </AppLink>
             <AppLink
               href={SITE.instagramUrl}
-              className="inline-flex min-h-[46px] items-center gap-2 rounded-xl border border-slate-600 bg-slate-900 px-4 text-sm font-semibold text-white"
+              className="inline-flex min-h-[44px] items-center gap-1 text-slate-300 transition-colors hover:text-white"
             >
-              <InstagramIcon className="h-4 w-4" />
-              Follow {SITE.instagramHandle}
+              {SITE.instagramHandle}
+              <ArrowUpRight className="h-3.5 w-3.5 text-slate-500" aria-hidden="true" />
             </AppLink>
           </div>
         </section>
@@ -90,51 +86,46 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
 
   if (page === 'contact') {
     return (
-      <div className="mx-auto max-w-4xl space-y-10 px-4 py-10 sm:px-6 sm:py-14">
-        <header className="space-y-3">
-          <p className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-300">
-            Contact
-          </p>
-          <h1 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-            Sponsors, Clients &amp; Enquiries
+      <div className="mx-auto max-w-3xl space-y-12 px-5 py-12 sm:px-8 sm:py-16">
+        <header>
+          <p className="text-xs font-semibold text-cyan-400">Contact</p>
+          <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.025em] text-white sm:text-4xl">
+            Sponsors, clients &amp; enquiries
           </h1>
-          <p className="text-base leading-relaxed text-slate-300">
-            Reach out directly by email for brand sponsorships, technical collaborations, client
-            projects, corrections, or episode suggestions.
+          <p className="prose-measure mt-4 text-base leading-relaxed text-slate-300">
+            Reach out directly by email for brand sponsorships, collaborations, client work,
+            corrections, or episode ideas.
           </p>
         </header>
 
-        <section className="surface-card space-y-6 rounded-2xl p-6 sm:p-8">
-          <div className="rounded-xl border border-cyan-500/30 bg-[#050914] p-5">
-            <p className="text-xs font-semibold uppercase tracking-wider text-cyan-300">
-              Primary Email
-            </p>
+        <section className="space-y-8 border-t border-slate-800 pt-10">
+          <div>
+            <p className="text-xs font-semibold text-slate-500">Email</p>
             <a
               href={`mailto:${SITE.contactEmail}`}
-              className="mt-2 inline-flex min-h-[44px] items-center gap-2 break-all text-lg font-extrabold text-white hover:text-cyan-200 sm:text-2xl"
+              className="mt-2 inline-flex min-h-[44px] items-center break-all text-xl font-bold text-cyan-400 transition-colors hover:text-cyan-300 sm:text-2xl"
             >
-              <Mail className="h-5 w-5 shrink-0 text-cyan-300" aria-hidden="true" />
               {SITE.contactEmail}
             </a>
-            <p className="mt-2 text-xs text-slate-400">
-              Include your company name, timeline, and brief goal so we can reply faster.
+            <p className="mt-1.5 text-sm text-slate-400">
+              Include your company name, timeline, and brief goal for a faster reply.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div className="rounded-xl border border-slate-800 bg-[#050914] p-5">
-              <h2 className="text-base font-bold text-white">Sponsorships &amp; Partnerships</h2>
-              <p className="mt-2 text-sm leading-relaxed text-slate-300">
+          <div className="grid grid-cols-1 gap-8 border-t border-slate-800 pt-8 sm:grid-cols-2">
+            <div>
+              <h2 className="text-base font-bold text-white">Sponsorships &amp; partnerships</h2>
+              <p className="mt-2 text-sm leading-relaxed text-slate-400">
                 Interested in sponsoring an episode or having an AI tool tested honestly on screen?
                 Email with your product link and launch window. All sponsorships are disclosed
-                plainly — we never sell guaranteed positive verdicts.
+                plainly &mdash; positive verdicts are never for sale.
               </p>
             </div>
-            <div className="rounded-xl border border-slate-800 bg-[#050914] p-5">
-              <h2 className="text-base font-bold text-white">Client Work &amp; Corrections</h2>
-              <p className="mt-2 text-sm leading-relaxed text-slate-300">
+            <div>
+              <h2 className="text-base font-bold text-white">Corrections &amp; broken links</h2>
+              <p className="mt-2 text-sm leading-relaxed text-slate-400">
                 Spot an outdated price, license change, or broken link on an episode page? Send the
-                episode URL and official source link and we will update it promptly.
+                episode URL and official source link and it will be updated promptly.
               </p>
             </div>
           </div>
@@ -149,19 +140,17 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
 
   if (page === 'privacy') {
     return (
-      <div className="mx-auto max-w-4xl space-y-8 px-4 py-10 sm:px-6 sm:py-14">
-        <header className="space-y-2">
-          <p className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-300">
-            Legal &middot; Updated {UPDATED_DATE}
-          </p>
-          <h1 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-            Privacy Policy
+      <div className="mx-auto max-w-3xl space-y-10 px-5 py-12 sm:px-8 sm:py-16">
+        <header>
+          <p className="text-xs text-slate-400">Legal &middot; Updated {UPDATED_DATE}</p>
+          <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.025em] text-white sm:text-4xl">
+            Privacy policy
           </h1>
         </header>
 
-        <div className="surface-card space-y-6 rounded-2xl p-6 text-sm leading-relaxed text-slate-300 sm:p-8 sm:text-base">
-          <section>
-            <h2 className="text-xl font-bold text-white">1. What We Collect</h2>
+        <div className="space-y-8 border-t border-slate-800 pt-10 text-[15px] leading-[1.75] text-slate-300">
+          <section className="prose-measure">
+            <h2 className="text-lg font-bold text-white">1. What we collect</h2>
             <p className="mt-2">
               {SITE.siteName} is an informational website for the {SITE.channelName} YouTube channel
               and Instagram account. We do not offer user accounts, file uploads, or contact-form
@@ -170,7 +159,7 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white">2. Email Newsletter</h2>
+            <h2 className="text-lg font-bold text-white">2. Email newsletter</h2>
             <p className="mt-2">
               We do not currently offer an email signup form and do not collect or store email
               addresses on this site. This policy will be updated before any newsletter provider is
@@ -179,30 +168,34 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white">3. Embedded Videos &amp; External Links</h2>
+            <h2 className="text-lg font-bold text-white">3. Embedded videos &amp; external links</h2>
             <p className="mt-2">
-              Episode pages use click-to-load <code className="text-slate-200">youtube-nocookie.com</code>{' '}
+              Episode pages use click-to-load{' '}
+              <code className="font-mono text-[13px] text-slate-200">youtube-nocookie.com</code>{' '}
               embeds. Nothing loads from YouTube&rsquo;s video player until you click Play. Thumbnail
-              images are loaded from YouTube&rsquo;s image CDN (<code className="text-slate-200">i.ytimg.com</code>).
-              External links (YouTube, Instagram, GitHub, official vendor docs) follow their own
-              privacy policies.
+              images are loaded from YouTube&rsquo;s image CDN (
+              <code className="font-mono text-[13px] text-slate-200">i.ytimg.com</code>). External
+              links follow their own privacy policies.
             </p>
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white">4. Hosting &amp; Basic Logs</h2>
+            <h2 className="text-lg font-bold text-white">4. Hosting &amp; basic logs</h2>
             <p className="mt-2">
-              This site is served over HTTPS through Cloudflare. Like any web host, standard request
-              metadata (such as IP address, browser type, and requested path) may be processed
-              temporarily for security, caching, and uptime protection.
+              This site is served over HTTPS through Cloudflare. Standard request metadata (such as
+              IP address, browser type, and requested path) may be processed temporarily for
+              security, caching, and uptime protection.
             </p>
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white">5. Questions</h2>
+            <h2 className="text-lg font-bold text-white">5. Questions</h2>
             <p className="mt-2">
               Email{' '}
-              <a href={`mailto:${SITE.contactEmail}`} className="text-cyan-300 underline hover:text-white">
+              <a
+                href={`mailto:${SITE.contactEmail}`}
+                className="text-cyan-400 underline hover:text-cyan-300"
+              >
                 {SITE.contactEmail}
               </a>{' '}
               with any privacy questions.
@@ -215,19 +208,17 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
 
   if (page === 'terms') {
     return (
-      <div className="mx-auto max-w-4xl space-y-8 px-4 py-10 sm:px-6 sm:py-14">
-        <header className="space-y-2">
-          <p className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-300">
-            Legal &middot; Updated {UPDATED_DATE}
-          </p>
-          <h1 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-            Terms of Use
+      <div className="mx-auto max-w-3xl space-y-10 px-5 py-12 sm:px-8 sm:py-16">
+        <header>
+          <p className="text-xs text-slate-400">Legal &middot; Updated {UPDATED_DATE}</p>
+          <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.025em] text-white sm:text-4xl">
+            Terms of use
           </h1>
         </header>
 
-        <div className="surface-card space-y-6 rounded-2xl p-6 text-sm leading-relaxed text-slate-300 sm:p-8 sm:text-base">
-          <section>
-            <h2 className="text-xl font-bold text-white">1. Informational Content</h2>
+        <div className="space-y-8 border-t border-slate-800 pt-10 text-[15px] leading-[1.75] text-slate-300">
+          <section className="prose-measure">
+            <h2 className="text-lg font-bold text-white">1. Informational content</h2>
             <p className="mt-2">
               Episode notes, summaries, prompts, and cheat sheets on {SITE.siteName} are provided
               for educational and informational use. You are welcome to copy prompts listed on
@@ -236,26 +227,26 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white">2. Third-Party Links &amp; Licenses</h2>
+            <h2 className="text-lg font-bold text-white">2. Third-party links &amp; licenses</h2>
             <p className="mt-2">
               We link to external repositories, official documentation, and vendor pricing pages.
-              Software licenses, model weights, API rates, and free-tier quotas change frequently —
-              always verify the live LICENSE file, terms, and pricing on the official source before
+              Software licenses, model weights, API rates, and free-tier quotas change frequently
+              &mdash; verify live LICENSE files, terms, and pricing on the official source before
               installing software or publishing commercial work.
             </p>
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white">3. Intellectual Property</h2>
+            <h2 className="text-lg font-bold text-white">3. Intellectual property</h2>
             <p className="mt-2">
               Original site copy, layouts, branding, and episode notes belong to {SITE.channelName}{' '}
-              ({SITE.siteName}). All third-party product names, logos, repositories, and trademarks
+              ({SITE.siteName}). Third-party product names, logos, repositories, and trademarks
               belong to their respective owners and are referenced for commentary and review.
             </p>
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white">4. No Warranty</h2>
+            <h2 className="text-lg font-bold text-white">4. No warranty</h2>
             <p className="mt-2">
               Content is provided &ldquo;as is&rdquo; without warranties of completeness, accuracy,
               or fitness for a particular purpose. Use good judgment before granting any AI tool
@@ -268,28 +259,27 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
   }
 
   return (
-    <div className="mx-auto max-w-4xl space-y-8 px-4 py-10 sm:px-6 sm:py-14">
-      <header className="space-y-2">
-        <p className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-300">
-          Disclosures &middot; Updated {UPDATED_DATE}
-        </p>
-        <h1 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+    <div className="mx-auto max-w-3xl space-y-10 px-5 py-12 sm:px-8 sm:py-16">
+      <header>
+        <p className="text-xs text-slate-400">Disclosures &middot; Updated {UPDATED_DATE}</p>
+        <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.025em] text-white sm:text-4xl">
           Disclaimer
         </h1>
       </header>
 
-      <div className="surface-card space-y-6 rounded-2xl p-6 text-sm leading-relaxed text-slate-300 sm:p-8 sm:text-base">
-        <section>
-          <h2 className="text-xl font-bold text-white">Editorial Independence</h2>
+      <div className="space-y-8 border-t border-slate-800 pt-10 text-[15px] leading-[1.75] text-slate-300">
+        <section className="prose-measure">
+          <h2 className="text-lg font-bold text-white">Editorial independence</h2>
           <p className="mt-2">
             Unless explicitly labeled otherwise on an episode page, episodes featured on{' '}
-            {SITE.siteName} are independent reviews — not sponsored by, endorsed by, or affiliated
-            with Google, OpenAI, Meta, Anthropic, MotionSites, or any third party mentioned.
+            {SITE.siteName} are independent reviews &mdash; not sponsored by, endorsed by, or
+            affiliated with Google, OpenAI, Meta, Anthropic, MotionSites, or any third party
+            mentioned.
           </p>
         </section>
 
         <section>
-          <h2 className="text-xl font-bold text-white">Synthetic Voice &amp; AI Assistance</h2>
+          <h2 className="text-lg font-bold text-white">Synthetic voice &amp; AI assistance</h2>
           <p className="mt-2">
             Narration across channel videos uses open-source synthetic voice generation (Kokoro TTS)
             paired with original research, testing, and editorial scripts. Individual episode pages
@@ -298,17 +288,17 @@ export function LegalPage({ page, onNavigate }: LegalPageProps) {
         </section>
 
         <section>
-          <h2 className="text-xl font-bold text-white">Not Professional Advice</h2>
+          <h2 className="text-lg font-bold text-white">Not professional advice</h2>
           <p className="mt-2">
-            Episode commentary — including career predictions, open-source license notes, pricing
-            comparisons, and privacy tips — is educational opinion only. It is not legal, financial,
-            career, or security advice. Verify commercial licenses with qualified counsel and
-            check live pricing on official vendor websites before paying.
+            Episode commentary &mdash; including career predictions, open-source license notes,
+            pricing comparisons, and privacy tips &mdash; is educational opinion only. It is not
+            legal, financial, career, or security advice. Verify commercial licenses with qualified
+            counsel and check live pricing on official vendor websites before paying.
           </p>
         </section>
 
         <section>
-          <h2 className="text-xl font-bold text-white">Snapshot Data</h2>
+          <h2 className="text-lg font-bold text-white">Snapshot data</h2>
           <p className="mt-2">
             GitHub star counts, free-tier usage limits, holiday trials, and regional pricing reflect
             the date noted on each episode page and may change after publication.

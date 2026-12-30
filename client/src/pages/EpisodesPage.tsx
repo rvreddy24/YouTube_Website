@@ -36,52 +36,57 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
   }, [query, selectedCategory]);
 
   return (
-    <div className="mx-auto max-w-6xl space-y-10 px-4 py-10 sm:px-6 sm:py-14">
-      <header className="max-w-3xl">
-        <p className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-300">
-          Episode Archive
-        </p>
-        <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-          All <span className="key-num">{EPISODES.length}</span> Episodes
+    <div className="mx-auto max-w-6xl space-y-10 px-5 py-12 sm:px-8 sm:py-16">
+      <header className="prose-measure">
+        <p className="text-xs font-semibold text-cyan-400">Archive</p>
+        <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.025em] text-white sm:text-4xl">
+          All <span className="key-num">{EPISODES.length}</span> episodes
         </h1>
         <p className="mt-3 text-base leading-relaxed text-slate-300">
-          Search by topic, repo, tool name, or Instagram keyword. Every episode page includes the
-          video, plain-English summary, timestamps, copyable prompts, and primary sources.
+          Search by topic, repo, tool name, or keyword. Every page includes the video, summary,
+          timestamps, prompts, and primary sources.
         </p>
       </header>
 
-      {/* Search & Filter controls */}
-      <div className="surface-card space-y-4 rounded-2xl p-4 sm:p-5">
-        <div className="relative">
-          <label htmlFor="episode-search" className="sr-only">
-            Search episodes
-          </label>
-          <Search
-            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400"
-            aria-hidden="true"
-          />
-          <input
-            id="episode-search"
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search episodes, keywords, or repos..."
-            className="min-h-[48px] w-full rounded-xl border border-slate-700 bg-[#050914] pl-10 pr-10 text-sm text-white placeholder:text-slate-500 focus:border-cyan-400"
-          />
-          {query && (
-            <button
-              type="button"
-              onClick={() => setQuery('')}
-              aria-label="Clear search"
-              className="absolute right-2 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-800 hover:text-white"
-            >
-              <X className="h-4 w-4" />
-            </button>
-          )}
+      {/* Open filter toolbar — no boxed container */}
+      <div className="space-y-4 border-y border-slate-800 py-5">
+        <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          <div className="relative w-full md:max-w-md">
+            <label htmlFor="episode-search" className="sr-only">
+              Search episodes
+            </label>
+            <Search
+              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500"
+              aria-hidden="true"
+            />
+            <input
+              id="episode-search"
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search episodes or keywords..."
+              className="min-h-[44px] w-full rounded-lg border border-slate-800 bg-[#0b1220] pl-10 pr-10 text-sm text-white placeholder:text-slate-500 focus:border-cyan-400"
+            />
+            {query && (
+              <button
+                type="button"
+                onClick={() => setQuery('')}
+                aria-label="Clear search"
+                className="absolute right-1.5 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-lg text-slate-400 hover:text-white"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            )}
+          </div>
+
+          <p className="text-xs text-slate-400">
+            Showing <span className="key-num font-semibold">{filtered.length}</span> of{' '}
+            <span className="key-num font-semibold">{EPISODES.length}</span>
+          </p>
         </div>
 
         <div
-          className="flex flex-wrap gap-2"
+          className="flex flex-wrap gap-x-5 gap-y-1"
           role="group"
           aria-label="Filter episodes by category"
         >
@@ -92,10 +97,10 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
                 key={cat}
                 type="button"
                 onClick={() => setSelectedCategory(cat)}
-                className={`min-h-[42px] rounded-xl px-3.5 text-xs font-semibold transition sm:text-sm ${
+                className={`min-h-[40px] border-b-2 text-sm transition-colors ${
                   active
-                    ? 'bg-gradient-to-r from-cyan-500 via-indigo-500 to-violet-500 text-white shadow'
-                    : 'border border-slate-700 bg-slate-900/80 text-slate-300 hover:border-slate-500 hover:text-white'
+                    ? 'border-cyan-400 font-semibold text-white'
+                    : 'border-transparent font-medium text-slate-400 hover:text-slate-200'
                 }`}
               >
                 {cat}
@@ -103,14 +108,8 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
             );
           })}
         </div>
-
-        <p className="text-xs text-slate-400">
-          Showing <span className="key-num font-bold">{filtered.length}</span> of{' '}
-          <span className="key-num font-bold">{EPISODES.length}</span> episodes
-        </p>
       </div>
 
-      {/* Results grid */}
       {filtered.length > 0 ? (
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {filtered.map((ep) => (
@@ -118,10 +117,10 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
           ))}
         </div>
       ) : (
-        <div className="surface-card rounded-2xl p-10 text-center">
-          <p className="text-lg font-bold text-white">No episodes matched that filter.</p>
+        <div className="py-14 text-center">
+          <p className="text-lg font-semibold text-white">No episodes matched that filter.</p>
           <p className="mt-2 text-sm text-slate-400">
-            Try clearing your search or choosing &ldquo;All&rdquo; categories.
+            Try clearing your search or selecting &ldquo;All&rdquo;.
           </p>
           <button
             type="button"
@@ -129,9 +128,9 @@ export function EpisodesPage({ onNavigate }: EpisodesPageProps) {
               setQuery('');
               setSelectedCategory('All');
             }}
-            className="mt-5 inline-flex min-h-[44px] items-center rounded-xl bg-white px-5 text-sm font-bold text-[#060a14] hover:bg-slate-200"
+            className="mt-5 inline-flex min-h-[44px] items-center rounded-lg border border-slate-800 px-5 text-sm font-medium text-slate-200 hover:border-slate-600 hover:text-white"
           >
-            Reset Filters
+            Reset filters
           </button>
         </div>
       )}
