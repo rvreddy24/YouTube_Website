@@ -34,6 +34,19 @@ export interface EpisodeStat {
   label: string;
 }
 
+export interface EpisodeFeeTable {
+  title: string;
+  note: string;
+  headers: string[];
+  rows: string[][];
+}
+
+export interface EpisodeChecklist {
+  title: string;
+  subtitle?: string;
+  items: string[];
+}
+
 export interface Episode {
   number: number;
   slug: string;
@@ -53,8 +66,12 @@ export interface Episode {
   resources: EpisodeResource[];
   prompts: EpisodePrompt[];
   sources: EpisodeSource[];
+  feeTable?: EpisodeFeeTable;
+  checklist?: EpisodeChecklist;
+  resourcesDisclosure?: string;
   disclosure: string;
   duration?: string | null;
+  displayDuration?: string | null;
   todos?: string[];
 }
 

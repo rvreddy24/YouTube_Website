@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rajvarshith.com/</loc><lastmod>2026-12-30</lastmod><priority>1.0</priority></url>
-  <url><loc>https://rajvarshith.com/episodes</loc><lastmod>2026-12-30</lastmod><priority>0.9</priority></url>
-  <url><loc>https://rajvarshith.com/resources</loc><lastmod>2026-12-30</lastmod><priority>0.9</priority></url>
+  <url><loc>https://rajvarshith.com/</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority></url>
+  <url><loc>https://rajvarshith.com/episodes</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
+  <url><loc>https://rajvarshith.com/resources</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
+  <url><loc>https://rajvarshith.com/episodes/7-realistic-ways-make-money-ai-2027</loc><lastmod>2026-12-31</lastmod><priority>0.85</priority></url>
   <url><loc>https://rajvarshith.com/episodes/nano-banana-3-tested</loc><lastmod>2026-12-30</lastmod><priority>0.85</priority></url>
   <url><loc>https://rajvarshith.com/episodes/6-free-github-repos-ai-video-studio</loc><lastmod>2026-12-29</lastmod><priority>0.85</priority></url>
   <url><loc>https://rajvarshith.com/episodes/cinematic-scroll-ai-skill-tested</loc><lastmod>2026-12-28</lastmod><priority>0.85</priority></url>
   <url><loc>https://rajvarshith.com/episodes/ai-predictions-2027-jobs-graded</loc><lastmod>2026-12-27</lastmod><priority>0.85</priority></url>
   <url><loc>https://rajvarshith.com/episodes/chatgpt-skydive-explained</loc><lastmod>2026-12-26</lastmod><priority>0.85</priority></url>
   <url><loc>https://rajvarshith.com/episodes/what-is-muse-meta-ai-agent</loc><lastmod>2026-12-25</lastmod><priority>0.85</priority></url>
-  <url><loc>https://rajvarshith.com/about</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
-  <url><loc>https://rajvarshith.com/contact</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
-  <url><loc>https://rajvarshith.com/privacy</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
-  <url><loc>https://rajvarshith.com/terms</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
-  <url><loc>https://rajvarshith.com/disclaimer</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
+  <url><loc>https://rajvarshith.com/about</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rajvarshith.com/contact</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rajvarshith.com/privacy</loc><lastmod>2026-12-31</lastmod><priority>0.4</priority></url>
+  <url><loc>https://rajvarshith.com/terms</loc><lastmod>2026-12-31</lastmod><priority>0.4</priority></url>
+  <url><loc>https://rajvarshith.com/disclaimer</loc><lastmod>2026-12-31</lastmod><priority>0.4</priority></url>
 </urlset>

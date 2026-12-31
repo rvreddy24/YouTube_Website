@@ -409,6 +409,81 @@ export function EpisodeDetailPage({
                   })}
                 </ul>
               </div>
+
+              {episode.feeTable && (
+                <div className="mt-8 space-y-3">
+                  <h3 className="text-lg font-bold tracking-[-0.015em] text-ink">
+                    {episode.feeTable.title}
+                  </h3>
+                  <div className="overflow-x-auto rounded-xl border border-line bg-surface shadow-token-sm">
+                    <table className="w-full min-w-[520px] border-collapse text-left text-sm">
+                      <thead className="border-b border-line bg-subtle text-xs font-semibold uppercase tracking-wider text-ink-muted">
+                        <tr>
+                          {episode.feeTable.headers.map((h) => (
+                            <th key={h} className="px-4 py-2.5 sm:px-5">
+                              {h}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-line">
+                        {episode.feeTable.rows.map((row) => (
+                          <tr key={row[0]} className="hover:bg-subtle/60">
+                            {row.map((cell, idx) => (
+                              <td
+                                key={idx}
+                                className={`px-4 py-3 align-top sm:px-5 ${
+                                  idx === 0
+                                    ? 'whitespace-nowrap font-semibold text-ink'
+                                    : idx === 1
+                                      ? 'font-medium text-ink'
+                                      : 'text-ink-muted'
+                                }`}
+                              >
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  <p className="text-xs leading-relaxed text-ink-muted">{episode.feeTable.note}</p>
+                </div>
+              )}
+
+              {episode.checklist && (
+                <div className="mt-8 space-y-3">
+                  <h3 className="text-lg font-bold tracking-[-0.015em] text-ink">
+                    {episode.checklist.title}
+                  </h3>
+                  {episode.checklist.subtitle && (
+                    <p className="prose-measure text-sm leading-relaxed text-ink-muted">
+                      {episode.checklist.subtitle}
+                    </p>
+                  )}
+                  <ol className="divide-y divide-line overflow-hidden rounded-xl border border-line bg-surface shadow-token-sm">
+                    {episode.checklist.items.map((item, idx) => (
+                      <li
+                        key={idx}
+                        className="flex items-start gap-3 px-4 py-3.5 text-sm leading-relaxed text-ink-secondary sm:px-5"
+                      >
+                        <span className="key-num mt-0.5 shrink-0 font-mono text-xs font-bold">
+                          0{idx + 1}
+                        </span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )}
+
+              {episode.resourcesDisclosure && (
+                <div className="mt-8 rounded-xl border border-line bg-subtle p-4 text-xs leading-relaxed text-ink-muted">
+                  <strong className="font-semibold text-ink">Important disclosure:</strong>{' '}
+                  {episode.resourcesDisclosure}
+                </div>
+              )}
             </section>
 
             {/* Prompts & Cheat Sheet */}

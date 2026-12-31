@@ -17,7 +17,7 @@ interface EpisodeCardProps {
 export function EpisodeCard({ episode, onNavigate, variant = 'grid' }: EpisodeCardProps) {
   const thumbnail = getYoutubeThumbnail(episode.youtubeId, 'maxresdefault');
   const fallbackThumb = getYoutubeThumbnail(episode.youtubeId, 'hqdefault');
-  const badgeLabel = episode.duration || `EP ${formatEpisodeNumber(episode.number)}`;
+  const badgeLabel = episode.displayDuration || `EP ${formatEpisodeNumber(episode.number)}`;
 
   if (variant === 'rail') {
     return (
