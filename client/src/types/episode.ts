@@ -3,7 +3,8 @@ export type EpisodeCategory =
   | 'Open Source & Video'
   | 'Web & Code'
   | 'AI Work & Career'
-  | 'AI Agents';
+  | 'AI Agents'
+  | 'AI Tools Tested';
 
 export interface EpisodeTimestamp {
   time: string;
@@ -15,6 +16,7 @@ export interface EpisodeResource {
   url: string;
   type: 'repo' | 'docs' | 'tool' | 'template' | 'cheat-sheet' | 'install' | 'pricing';
   note?: string;
+  rel?: string;
 }
 
 export interface EpisodePrompt {
@@ -27,6 +29,7 @@ export interface EpisodeSource {
   label: string;
   url: string;
   publisher?: string;
+  rel?: string;
 }
 
 export interface EpisodeStat {
@@ -68,6 +71,7 @@ export interface Episode {
   sources: EpisodeSource[];
   feeTable?: EpisodeFeeTable;
   checklist?: EpisodeChecklist;
+  resourcesTopDisclosure?: string;
   resourcesDisclosure?: string;
   disclosure: string;
   duration?: string | null;

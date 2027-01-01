@@ -7,6 +7,7 @@ interface AppLinkProps {
   children: ReactNode;
   ariaLabel?: string;
   onClick?: () => void;
+  rel?: string;
 }
 
 export function AppLink({
@@ -16,6 +17,7 @@ export function AppLink({
   children,
   ariaLabel,
   onClick,
+  rel,
 }: AppLinkProps) {
   const isExternal = /^https?:\/\/|^mailto:/i.test(href);
 
@@ -24,7 +26,7 @@ export function AppLink({
       <a
         href={href}
         target={href.startsWith('http') ? '_blank' : undefined}
-        rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
+        rel={href.startsWith('http') ? rel || 'noopener noreferrer' : undefined}
         className={className}
         aria-label={ariaLabel}
         onClick={onClick}

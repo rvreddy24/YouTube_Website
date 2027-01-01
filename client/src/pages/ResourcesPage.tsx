@@ -120,6 +120,16 @@ export function ResourcesPage({ onNavigate }: ResourcesPageProps) {
               </div>
             </div>
 
+            {ep.resourcesTopDisclosure && (
+              <div
+                role="note"
+                className="mt-4 rounded-xl border border-line bg-accent-soft p-4 text-xs leading-relaxed text-ink sm:text-sm"
+              >
+                <strong className="font-semibold text-ink">Affiliate &amp; promotion disclosure:</strong>{' '}
+                {ep.resourcesTopDisclosure}
+              </div>
+            )}
+
             <div className="mt-5 overflow-hidden rounded-xl border border-line bg-surface shadow-token-sm">
               <ul className="divide-y divide-line">
                 {ep.resources.map((res) => {
@@ -128,6 +138,7 @@ export function ResourcesPage({ onNavigate }: ResourcesPageProps) {
                     <li key={res.url + res.label}>
                       <AppLink
                         href={res.url}
+                        rel={res.rel}
                         className="group flex min-h-[50px] items-start justify-between gap-4 px-5 py-3 text-sm transition-colors hover:bg-subtle"
                       >
                         <div className="flex min-w-0 items-start gap-3">

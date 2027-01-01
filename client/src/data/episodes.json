@@ -1,5 +1,125 @@
 [
   {
+    "number": 9,
+    "slug": "ai-clipping-tools-tested-klap",
+    "title": "AI Clipping Tools Tested: Klap and 4 Others on the Same Video",
+    "date": "2027-01-04",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "keyword": "CLIPS",
+    "instagramTeaserUrl": null,
+    "category": "AI Tools Tested",
+    "featured": true,
+    "keyStat": {
+      "value": "5",
+      "label": "Clipping tools tested"
+    },
+    "summary": "Same 9:15 faceless video fed into 5 AI clipping tools — Vizard, OpusClip, 2short.ai, Submagic, Klap — real hooks, captions, reframing, watermarks, speed, live USD pricing. Real limitations shown for every tool.",
+    "plainEnglishSummary": [
+      "Instead of taking marketing pages at face value, we fed the exact same 9:15 faceless video (Episode 7) into five popular AI clipping tools — Vizard, OpusClip, 2short.ai, Submagic, and Klap — using a consistent 4-step pipeline and 6 scoring criteria.",
+      "Every tool was checked on real hook selection, caption accuracy, vertical reframing, watermarks, export speed, and live USD pricing — plus a closer look at Klap's phone app and honest limitations across all five platforms.",
+      "No single clipping tool is perfect. Choose based on export quality, watermark rules, and live pricing — and always double-check current plans before subscribing. Note: Klap's Calendar and Analytics demo shown uses sample data, not live channel results."
+    ],
+    "takeaways": [
+      "No tool is perfect; pick by export quality, watermark and price — verify live pricing first.",
+      "All 5 tools (Vizard, OpusClip, 2short.ai, Submagic, and Klap) were tested on the exact same 9:15 faceless source video for a fair side-by-side comparison.",
+      "Real limitations were shown for every tool, including Klap's honest limitations and sample-data Calendar/Analytics demo.",
+      "Paid promotion disclosure: Klap provided 30 days of Pro free for review only with no script control and no fee; the Klap link below is an affiliate link."
+    ],
+    "timestamps": [
+      { "time": "00:00", "label": "The Clipping Economy + 5 Tools Tested" },
+      { "time": "00:24", "label": "Disclosure, What Clipping Is & 4-Step Pipeline" },
+      { "time": "00:50", "label": "Test Rules & 6 Scoring Criteria" },
+      { "time": "01:15", "label": "01 · Vizard" },
+      { "time": "02:06", "label": "02 · OpusClip" },
+      { "time": "03:15", "label": "03 · 2short.ai" },
+      { "time": "04:24", "label": "04 · Submagic" },
+      { "time": "05:24", "label": "05 · Klap Deep Dive" },
+      { "time": "06:16", "label": "Klap Phone App" },
+      { "time": "06:35", "label": "Klap Honest Limitations" },
+      { "time": "08:00", "label": "5-Tool Scorecard & Verdict" },
+      { "time": "09:07", "label": "Testing Rule & Final Disclosure" }
+    ],
+    "resourcesTopDisclosure": "Klap gave me 30 days of Pro free to test. The Klap link is an affiliate link — I may earn commission. Free Pro was for my review only; viewers get Klap's free 1-video preview, paid plans from $14.50/mo billed yearly. Paid promotion, no script control, no fee.",
+    "resources": [
+      {
+        "label": "Klap (Affiliate Link)",
+        "url": "https://klap.app?via=raj-varshith-reddy",
+        "type": "tool",
+        "rel": "sponsored nofollow noopener",
+        "note": "Affiliate link — viewers get Klap's free 1-video preview; paid plans from $14.50/mo billed yearly (verify live pricing)."
+      },
+      {
+        "label": "OpusClip Pricing",
+        "url": "https://www.opus.pro/pricing",
+        "type": "pricing",
+        "note": "Live USD pricing verified 1 Jan 2027 — check before subscribing."
+      },
+      {
+        "label": "Vizard Pricing",
+        "url": "https://vizard.ai/pricing",
+        "type": "pricing",
+        "note": "Live USD pricing verified 1 Jan 2027 — check before subscribing."
+      },
+      {
+        "label": "Submagic Pricing",
+        "url": "https://www.submagic.co/pricing",
+        "type": "pricing",
+        "note": "Live USD pricing verified 1 Jan 2027 — check before subscribing."
+      },
+      {
+        "label": "2short.ai Pricing",
+        "url": "https://2short.ai/pricing",
+        "type": "pricing",
+        "note": "Live USD pricing verified 1 Jan 2027 — check before subscribing."
+      },
+      {
+        "label": "Source Video Used in All 5 Tests (Episode 7)",
+        "url": "https://youtu.be/v1koQDbH-C0",
+        "type": "docs",
+        "note": "Same 9:15 faceless video fed into Vizard, OpusClip, 2short.ai, Submagic, and Klap."
+      }
+    ],
+    "resourcesDisclosure": "Prices verified 1 Jan 2027 — always check live pricing pages before subscribing. Klap Calendar/Analytics demo shown in the video uses sample data, not live channel results.",
+    "prompts": [],
+    "sources": [
+      {
+        "label": "Klap (Affiliate Link)",
+        "url": "https://klap.app?via=raj-varshith-reddy",
+        "publisher": "Klap",
+        "rel": "sponsored nofollow noopener"
+      },
+      {
+        "label": "OpusClip Pricing",
+        "url": "https://www.opus.pro/pricing",
+        "publisher": "OpusClip"
+      },
+      {
+        "label": "Vizard Pricing",
+        "url": "https://vizard.ai/pricing",
+        "publisher": "Vizard"
+      },
+      {
+        "label": "Submagic Pricing",
+        "url": "https://www.submagic.co/pricing",
+        "publisher": "Submagic"
+      },
+      {
+        "label": "2short.ai Pricing",
+        "url": "https://2short.ai/pricing",
+        "publisher": "2short.ai"
+      },
+      {
+        "label": "Source Video — Episode 7 (9:15)",
+        "url": "https://youtu.be/v1koQDbH-C0",
+        "publisher": "Raj Varshith"
+      }
+    ],
+    "disclosure": "Klap gave me 30 days of Pro free to test. The Klap link is an affiliate link — I may earn commission. Free Pro was for my review only; viewers get Klap's free 1-video preview, paid plans from $14.50/mo billed yearly. Paid promotion, no script control, no fee. Prices verified 1 Jan 2027; check live before subscribing. Klap Calendar/Analytics demo is sample data, not live results.",
+    "duration": null,
+    "displayDuration": null
+  },
+  {
     "number": 8,
     "slug": "google-antigravity-every-feature-tested",
     "title": "Google Antigravity: Every Feature Tested (Free vs Pro)",

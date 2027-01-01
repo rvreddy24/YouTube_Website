@@ -374,6 +374,16 @@ export function EpisodeDetailPage({
                 )}
               </div>
 
+              {episode.resourcesTopDisclosure && (
+                <div
+                  role="note"
+                  className="mt-4 rounded-xl border border-line bg-accent-soft p-4 text-xs leading-relaxed text-ink sm:text-sm"
+                >
+                  <strong className="font-semibold text-ink">Affiliate &amp; promotion disclosure:</strong>{' '}
+                  {episode.resourcesTopDisclosure}
+                </div>
+              )}
+
               <div className="mt-4 overflow-hidden rounded-xl border border-line bg-surface shadow-token-sm">
                 <ul className="divide-y divide-line">
                   {episode.resources.map((res) => {
@@ -382,6 +392,7 @@ export function EpisodeDetailPage({
                       <li key={res.url + res.label}>
                         <AppLink
                           href={res.url}
+                          rel={res.rel}
                           className="group flex min-h-[54px] items-start justify-between gap-4 px-4 py-3 text-sm transition-colors hover:bg-subtle sm:px-5"
                         >
                           <div className="flex min-w-0 items-start gap-3">
@@ -577,6 +588,7 @@ export function EpisodeDetailPage({
                       <li key={src.url + src.label}>
                         <AppLink
                           href={src.url}
+                          rel={src.rel}
                           className="inline-flex min-h-[34px] items-start gap-2 text-sm text-accent hover:text-accent-hover"
                         >
                           {brandIcon ? <span className="mt-0.5 shrink-0">{brandIcon}</span> : null}
