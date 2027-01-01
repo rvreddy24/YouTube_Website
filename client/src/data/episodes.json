@@ -1,5 +1,178 @@
 [
   {
+    "number": 8,
+    "slug": "google-antigravity-every-feature-tested",
+    "title": "Google Antigravity: Every Feature Tested (Free vs Pro)",
+    "date": "2027-01-01",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "keyword": "GRAVITY",
+    "instagramTeaserUrl": null,
+    "category": "AI Agents",
+    "featured": true,
+    "keyStat": {
+      "value": "7",
+      "label": "Surfaces mapped"
+    },
+    "summary": "Google Antigravity mapped across App, Mobile, Web, IDE, Extensions, CLI and Python SDK — every feature, exact Free vs Pro US and India prices, paid-only features labelled honestly, never faked.",
+    "plainEnglishSummary": [
+      "Half of Google Antigravity is free — the real paywall sits around premium models, coordinated agent teamwork, and cloud runs. Knowing where that line falls helps you check your tier before subscribing.",
+      "In this episode, we map Antigravity across all 7 surfaces (App, Mobile, Web, IDE, Extensions, CLI, and Python SDK): model access (Helium and Hydrogen free vs. Neon, Carbon, Orchestrator, and Claude paid), the real coding loop, Swarm vs. paid Boost/Teamwork modes, customization, scheduled and autonomous runs, Remote Agents, and beyond-coding outputs like voice, PNGs, and widgets.",
+      "Every paid-only feature is labelled honestly rather than faked, alongside verified US and India plan pricing checked January 1, 2027 and all 10 official documentation links below."
+    ],
+    "takeaways": [
+      "Half of Antigravity is free; the paywall is models, teamwork and cloud runs — check your tier before subscribing.",
+      "Helium and Hydrogen models are available on the free tier; Neon, Carbon, Orchestrator, and Claude require paid Pro or Ultra plans.",
+      "/swarm and subagents work across all plans, while /boost and /teamwork are paid-tier workflows.",
+      "Remote Agents are available on all personal plans since v2.43.0 (22 Dec 2026); Cloud Automations and deploy require Pro or Ultra.",
+      "Exact quota numbers are unpublished (weekly free refresh, 5-hour paid refresh). Verify live pricing and tier access in-product before upgrading."
+    ],
+    "timestamps": [
+      { "time": "00:00", "label": "Hook & What Changed" },
+      { "time": "01:08", "label": "Seven Surfaces, One Brain" },
+      { "time": "02:25", "label": "Models & The Real Paywall" },
+      { "time": "03:56", "label": "The Real Coding Loop" },
+      { "time": "05:11", "label": "Agent Teams: Swarm vs Paid" },
+      { "time": "06:43", "label": "How I Actually Customize It" },
+      { "time": "07:58", "label": "Schedules & Autonomous Runs" },
+      { "time": "08:58", "label": "Close Your Laptop: Remote + Mobile" },
+      { "time": "10:19", "label": "CLI, IDE Extensions & Python SDK" },
+      { "time": "11:42", "label": "Beyond Coding: Voice, PNGs & Widgets" },
+      { "time": "13:04", "label": "Safety, Prices & Quota Truth" },
+      { "time": "14:23", "label": "Free vs Pro Verdict" }
+    ],
+    "resources": [
+      {
+        "label": "Google Antigravity — Features Documentation",
+        "url": "https://antigravity.google/docs/features/",
+        "type": "docs",
+        "note": "Official breakdown across all 7 Antigravity surfaces."
+      },
+      {
+        "label": "Google Antigravity — Models",
+        "url": "https://antigravity.google/docs/models/",
+        "type": "docs",
+        "note": "Helium/Hydrogen free vs. Neon/Carbon/Orchestrator/Claude paid."
+      },
+      {
+        "label": "Google Antigravity — Plans",
+        "url": "https://antigravity.google/docs/plans/",
+        "type": "pricing",
+        "note": "Plan tiers and feature availability."
+      },
+      {
+        "label": "Google Antigravity — Pricing",
+        "url": "https://antigravity.google/pricing/",
+        "type": "pricing",
+        "note": "US Pro $19.99 / Ultra from $99.99 (verify live before subscribing)."
+      },
+      {
+        "label": "Google AI Plans — India Pricing",
+        "url": "https://one.google.com/intl/en_in/about/google-ai-plans/",
+        "type": "pricing",
+        "note": "India Plus ₹399 / Pro ₹1,950 / Ultra from ₹6,500 per month (verify live)."
+      },
+      {
+        "label": "Swarm & Subagents Docs",
+        "url": "https://antigravity.google/docs/swarm/",
+        "type": "docs",
+        "note": "Available across all plans."
+      },
+      {
+        "label": "Remote Agents Docs",
+        "url": "https://antigravity.google/docs/remote-agents/",
+        "type": "docs",
+        "note": "All personal plans since v2.43.0 (22 Dec 2026)."
+      },
+      {
+        "label": "Antigravity Apps Docs",
+        "url": "https://antigravity.google/docs/apps/",
+        "type": "docs"
+      },
+      {
+        "label": "Antigravity CLI Headless Docs",
+        "url": "https://antigravity.google/docs/cli/headless/",
+        "type": "docs"
+      },
+      {
+        "label": "Antigravity Python SDK Overview",
+        "url": "https://antigravity.google/docs/sdk/overview/",
+        "type": "docs"
+      }
+    ],
+    "feeTable": {
+      "title": "Free vs Pro Snapshot (Verified 1 Jan 2027)",
+      "note": "Pricing and features change — verify official pages above and check tier access in-product before subscribing.",
+      "headers": ["Area", "Free Tier", "Paid (Pro / Ultra)"],
+      "rows": [
+        ["Models", "Helium, Hydrogen", "Neon, Carbon, Orchestrator, Claude"],
+        ["Agent Teams", "/swarm and subagents (all plans)", "/boost and /teamwork (paid)"],
+        ["Remote Agents", "All personal plans since v2.43.0 (22 Dec 2026)", "All personal plans"],
+        ["Cloud Automations / Deploy", "Not included", "Pro / Ultra"],
+        ["Quota Refresh", "Unpublished numbers (weekly refresh)", "Unpublished numbers (5-hour refresh)"],
+        ["India Pricing (Monthly)", "₹0", "Plus ₹399 · Pro ₹1,950 · Ultra from ₹6,500"],
+        ["US Pricing (Monthly)", "$0", "Pro $19.99 · Ultra from $99.99"]
+      ]
+    },
+    "resourcesDisclosure": "Not sponsored by Google. Paid-only features are labelled, not faked. Official demo excerpts credited. Pricing and feature access verified 1 Jan 2027 — always verify official pages and check your tier in-product.",
+    "prompts": [],
+    "sources": [
+      {
+        "label": "Google Antigravity Features Documentation",
+        "url": "https://antigravity.google/docs/features/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google Antigravity Models Documentation",
+        "url": "https://antigravity.google/docs/models/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google Antigravity Plans",
+        "url": "https://antigravity.google/docs/plans/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google Antigravity Pricing",
+        "url": "https://antigravity.google/pricing/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google AI Plans (India)",
+        "url": "https://one.google.com/intl/en_in/about/google-ai-plans/",
+        "publisher": "Google One"
+      },
+      {
+        "label": "Google Antigravity Swarm Documentation",
+        "url": "https://antigravity.google/docs/swarm/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google Antigravity Remote Agents Documentation",
+        "url": "https://antigravity.google/docs/remote-agents/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google Antigravity Apps Documentation",
+        "url": "https://antigravity.google/docs/apps/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google Antigravity CLI Headless Documentation",
+        "url": "https://antigravity.google/docs/cli/headless/",
+        "publisher": "Google"
+      },
+      {
+        "label": "Google Antigravity Python SDK Overview",
+        "url": "https://antigravity.google/docs/sdk/overview/",
+        "publisher": "Google"
+      }
+    ],
+    "disclosure": "Not sponsored by Google. Paid-only features labelled, not faked. Official demo excerpts credited. Pricing verified 1 Jan 2027.",
+    "duration": "PT15M13S",
+    "displayDuration": "15:13"
+  },
+  {
     "number": 7,
     "slug": "7-realistic-ways-make-money-ai-2027",
     "title": "7 Realistic Ways to Make Money With AI in 2027 (Real Fees, No Hype)",
