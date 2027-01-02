@@ -130,38 +130,62 @@ export function ResourcesPage({ onNavigate }: ResourcesPageProps) {
               </div>
             )}
 
-            <div className="mt-5 overflow-hidden rounded-xl border border-line bg-surface shadow-token-sm">
-              <ul className="divide-y divide-line">
-                {ep.resources.map((res) => {
-                  const brandIcon = PlatformIconForUrl({ url: res.url, className: 'h-4 w-4' });
-                  return (
-                    <li key={res.url + res.label}>
-                      <AppLink
-                        href={res.url}
-                        rel={res.rel}
-                        className="group flex min-h-[50px] items-start justify-between gap-4 px-5 py-3 text-sm transition-colors hover:bg-subtle"
-                      >
-                        <div className="flex min-w-0 items-start gap-3">
-                          {brandIcon ? <span className="mt-0.5 shrink-0">{brandIcon}</span> : null}
-                          <div className="min-w-0">
-                            <span className="font-semibold text-ink group-hover:text-accent">
-                              {res.label}
-                            </span>
-                            {res.note && (
-                              <span className="mt-0.5 block text-xs text-ink-muted">{res.note}</span>
-                            )}
+            {ep.resources.length > 0 && (
+              <div className="mt-5 overflow-hidden rounded-xl border border-line bg-surface shadow-token-sm">
+                <ul className="divide-y divide-line">
+                  {ep.resources.map((res) => {
+                    const brandIcon = PlatformIconForUrl({ url: res.url, className: 'h-4 w-4' });
+                    return (
+                      <li key={res.url + res.label}>
+                        <AppLink
+                          href={res.url}
+                          rel={res.rel}
+                          className="group flex min-h-[50px] items-start justify-between gap-4 px-5 py-3 text-sm transition-colors hover:bg-subtle"
+                        >
+                          <div className="flex min-w-0 items-start gap-3">
+                            {brandIcon ? <span className="mt-0.5 shrink-0">{brandIcon}</span> : null}
+                            <div className="min-w-0">
+                              <span className="font-semibold text-ink group-hover:text-accent">
+                                {res.label}
+                              </span>
+                              {res.note && (
+                                <span className="mt-0.5 block text-xs text-ink-muted">{res.note}</span>
+                              )}
+                            </div>
                           </div>
-                        </div>
-                        <ArrowUpRight
-                          className="mt-0.5 h-4 w-4 shrink-0 text-ink-muted group-hover:text-accent"
-                          aria-hidden="true"
-                        />
-                      </AppLink>
+                          <ArrowUpRight
+                            className="mt-0.5 h-4 w-4 shrink-0 text-ink-muted group-hover:text-accent"
+                            aria-hidden="true"
+                          />
+                        </AppLink>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            )}
+
+            {ep.checklist && (
+              <div className="mt-5 space-y-2.5">
+                <h3 className="text-sm font-bold text-ink">{ep.checklist.title}</h3>
+                {ep.checklist.subtitle && (
+                  <p className="text-xs leading-relaxed text-ink-muted">{ep.checklist.subtitle}</p>
+                )}
+                <ol className="divide-y divide-line overflow-hidden rounded-xl border border-line bg-surface shadow-token-sm">
+                  {ep.checklist.items.map((item, idx) => (
+                    <li
+                      key={idx}
+                      className="flex items-start gap-3 px-5 py-3 text-sm text-ink-secondary"
+                    >
+                      <span className="key-num mt-0.5 shrink-0 font-mono text-xs font-bold">
+                        0{idx + 1}
+                      </span>
+                      <span>{item}</span>
                     </li>
-                  );
-                })}
-              </ul>
-            </div>
+                  ))}
+                </ol>
+              </div>
+            )}
 
             {ep.prompts.length > 0 && (
               <div className="mt-6 space-y-4">

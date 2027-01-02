@@ -384,42 +384,44 @@ export function EpisodeDetailPage({
                 </div>
               )}
 
-              <div className="mt-4 overflow-hidden rounded-xl border border-line bg-surface shadow-token-sm">
-                <ul className="divide-y divide-line">
-                  {episode.resources.map((res) => {
-                    const brandIcon = PlatformIconForUrl({ url: res.url, className: 'h-4 w-4' });
-                    return (
-                      <li key={res.url + res.label}>
-                        <AppLink
-                          href={res.url}
-                          rel={res.rel}
-                          className="group flex min-h-[54px] items-start justify-between gap-4 px-4 py-3 text-sm transition-colors hover:bg-subtle sm:px-5"
-                        >
-                          <div className="flex min-w-0 items-start gap-3">
-                            {brandIcon ? <span className="mt-0.5 shrink-0">{brandIcon}</span> : null}
-                            <div className="min-w-0">
-                              <p className="font-semibold text-ink group-hover:text-accent">
-                                {res.label}
-                              </p>
-                              {res.note && (
-                                <p className="mt-0.5 text-xs leading-relaxed text-ink-muted">
-                                  {res.note}
+              {episode.resources.length > 0 && (
+                <div className="mt-4 overflow-hidden rounded-xl border border-line bg-surface shadow-token-sm">
+                  <ul className="divide-y divide-line">
+                    {episode.resources.map((res) => {
+                      const brandIcon = PlatformIconForUrl({ url: res.url, className: 'h-4 w-4' });
+                      return (
+                        <li key={res.url + res.label}>
+                          <AppLink
+                            href={res.url}
+                            rel={res.rel}
+                            className="group flex min-h-[54px] items-start justify-between gap-4 px-4 py-3 text-sm transition-colors hover:bg-subtle sm:px-5"
+                          >
+                            <div className="flex min-w-0 items-start gap-3">
+                              {brandIcon ? <span className="mt-0.5 shrink-0">{brandIcon}</span> : null}
+                              <div className="min-w-0">
+                                <p className="font-semibold text-ink group-hover:text-accent">
+                                  {res.label}
                                 </p>
-                              )}
+                                {res.note && (
+                                  <p className="mt-0.5 text-xs leading-relaxed text-ink-muted">
+                                    {res.note}
+                                  </p>
+                                )}
+                              </div>
                             </div>
-                          </div>
-                          <div className="flex shrink-0 items-center gap-2 pt-0.5 text-xs font-medium text-ink-muted">
-                            <span className="hidden sm:inline">
-                              {RESOURCE_TYPE_LABELS[res.type] || res.type}
-                            </span>
-                            <ArrowUpRight className="h-4 w-4 group-hover:text-accent" aria-hidden="true" />
-                          </div>
-                        </AppLink>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
+                            <div className="flex shrink-0 items-center gap-2 pt-0.5 text-xs font-medium text-ink-muted">
+                              <span className="hidden sm:inline">
+                                {RESOURCE_TYPE_LABELS[res.type] || res.type}
+                              </span>
+                              <ArrowUpRight className="h-4 w-4 group-hover:text-accent" aria-hidden="true" />
+                            </div>
+                          </AppLink>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              )}
 
               {episode.feeTable && (
                 <div className="mt-8 space-y-3">

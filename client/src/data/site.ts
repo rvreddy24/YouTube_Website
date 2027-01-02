@@ -27,6 +27,7 @@ export const LATEST_EPISODE: Episode = EPISODES[0];
 export const BEST_EPISODES: Episode[] = EPISODES.filter((ep) => ep.featured);
 
 export const ALL_CATEGORIES: EpisodeCategory[] = [
+  'AI News',
   'AI Tools Tested',
   'Image & Design',
   'Open Source & Video',
@@ -92,6 +93,14 @@ export const CATEGORY_THEMES: Record<EpisodeCategory, CategoryTheme> = {
     text: 'text-sky-300',
     glow: 'from-sky-500/20 via-cyan-500/10 to-transparent',
     bar: 'from-sky-400 via-cyan-400 to-teal-400',
+  },
+  'AI News': {
+    label: 'AI News',
+    gradient: 'from-cyan-400 via-sky-400 to-indigo-400',
+    border: 'border-cyan-400/30',
+    text: 'text-cyan-300',
+    glow: 'from-cyan-500/20 via-sky-500/10 to-transparent',
+    bar: 'from-cyan-400 via-sky-400 to-indigo-400',
   },
 };
 

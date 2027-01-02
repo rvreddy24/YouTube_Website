@@ -4,7 +4,8 @@ export type EpisodeCategory =
   | 'Web & Code'
   | 'AI Work & Career'
   | 'AI Agents'
-  | 'AI Tools Tested';
+  | 'AI Tools Tested'
+  | 'AI News';
 
 export interface EpisodeTimestamp {
   time: string;

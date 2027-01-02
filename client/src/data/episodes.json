@@ -1,5 +1,51 @@
 [
   {
+    "number": 10,
+    "slug": "ai-news-this-week-grok-5-gemini-price",
+    "title": "AI News This Week: Grok 5, Gemini Price Double & a Trial Ending Tonight",
+    "date": "2027-01-02",
+    "youtubeId": "V3pUbrCMBlY",
+    "youtubeUrl": "https://youtu.be/V3pUbrCMBlY",
+    "keyword": "WEEK",
+    "instagramTeaserUrl": null,
+    "category": "AI News",
+    "featured": true,
+    "keyStat": {
+      "value": "5",
+      "label": "AI changes this week"
+    },
+    "summary": "First Saturday Windup — five AI changes this week, what each costs you, exact things to do this weekend: Grok 5 closed beta, Gemini Flash API price doubling + January shutdowns, Codex iPhone previews, Qwen-Image-3.5, Claude Desktop update.",
+    "plainEnglishSummary": [
+      "First Saturday Windup — a focused roundup of five AI changes this week, what each change costs you, and the concrete checks worth doing this weekend.",
+      "This episode covers Grok 5 closed beta, Gemini Flash API price doubling alongside January shutdowns, Codex iPhone previews, Qwen-Image-3.5, and the Claude Desktop update.",
+      "Check your Gemini API usage and pricing before January changes hit, and review any trials or betas ending soon that need action this weekend."
+    ],
+    "takeaways": [
+      "Check Gemini API usage/pricing before January changes hit; trials/betas ending need action this weekend.",
+      "Five changes covered in one roundup: Grok 5 closed beta, Gemini Flash API price doubling + January shutdowns, Codex iPhone previews, Qwen-Image-3.5, and Claude Desktop update.",
+      "Verify live pricing, shutdown timelines, and beta availability directly with each provider before updating workflows."
+    ],
+    "timestamps": [],
+    "resources": [],
+    "checklist": {
+      "title": "This Week's 5 Topics — Weekend Checklist",
+      "subtitle": "Five AI changes covered in this Saturday Windup. Check official product and pricing pages before taking action.",
+      "items": [
+        "Grok 5 closed beta",
+        "Gemini Flash API price doubling + January shutdowns",
+        "Codex iPhone previews",
+        "Qwen-Image-3.5",
+        "Claude Desktop update"
+      ]
+    },
+    "resourcesDisclosure": "Check official provider pages for current pricing, timelines, and beta/trial availability before changing production workflows.",
+    "prompts": [],
+    "sources": [],
+    "disclosure": "First Saturday Windup — qualitative episode summary. Always verify current pricing, API deprecation schedules, and trial terms directly on each provider's official site.",
+    "duration": "PT11M54S",
+    "displayDuration": "11:54"
+  },
+  {
     "number": 9,
     "slug": "ai-clipping-tools-tested-klap",
     "title": "AI Clipping Tools Tested: Klap and 4 Others on the Same Video",
